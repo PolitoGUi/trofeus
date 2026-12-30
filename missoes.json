@@ -1,0 +1,35 @@
+{
+ "dia": "2026-12-30",
+ "lista": [
+  {
+   "id": "principal",
+   "brawler": "THUNDER FROGS",
+   "nome": "Thunder Frogs",
+   "alvo": 100,
+   "base": 592,
+   "origem": "meta",
+   "posicao_meta": 3,
+   "progresso": 0,
+   "feita": false
+  },
+  {
+   "id": "variedade",
+   "nome": "Vencer com 3 Brawlers diferentes",
+   "alvo": 3,
+   "progresso": 1,
+   "feita": false
+  },
+  {
+   "id": "desafio",
+   "modo": "knockout",
+   "nome": "Vencer 3 no Nocaute",
+   "alvo": 3,
+   "progresso": 0,
+   "feita": false
+  }
+ ],
+ "alvo": 100,
+ "ajuste": "2026-12-30",
+ "historico": [],
+ "sequencia": 0
+}
