@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71306,
- "recorde": 71314,
+ "trofeus": 71343,
+ "recorde": 71343,
  "vitorias": {
-  "3v3": 15455,
+  "3v3": 15457,
   "solo": 861,
   "duo": 1549
  },
@@ -13,10 +13,52 @@
   {
    "dia": "2026-12-30",
    "inicio": 71229,
-   "fim": 71306
+   "fim": 71343
   }
  ],
  "batalhas": [
+  {
+   "hora": "20261230T110837.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 19,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Think Ahead",
+   "duracao": 83,
+   "craque": true,
+   "aliados": [
+    "MINA",
+    "MANDY"
+   ],
+   "rivais": [
+    "SURGE",
+    "PIPER",
+    "BROCK"
+   ]
+  },
+  {
+   "hora": "20261230T033829.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 18,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Think Ahead",
+   "duracao": 94,
+   "craque": true,
+   "aliados": [
+    "MANDY",
+    "GRAY"
+   ],
+   "rivais": [
+    "NAJIA",
+    "PIPER",
+    "FINX"
+   ]
+  },
   {
    "hora": "20261230T032658.000Z",
    "modo": "brawlBall",
@@ -541,63 +583,9 @@
     "CHARLIE",
     "GALE"
    ]
-  },
-  {
-   "hora": "20261228T030355.000Z",
-   "modo": "duoShowdown",
-   "tipo": "ranked",
-   "resultado": null,
-   "posicao": 2,
-   "trofeus": 4,
-   "brawler": "BROCK",
-   "mapa": "Acid Lakes",
-   "duracao": null,
-   "craque": false,
-   "aliados": [
-    "MORTIS",
-    "KIT"
-   ],
-   "rivais": [
-    "BONNIE",
-    "NORI",
-    "CROW",
-    "LILY",
-    "JUJU",
-    "DYNAMIKE",
-    "PIPER",
-    "JACKY",
-    "JUJU"
-   ]
-  },
-  {
-   "hora": "20261228T030154.000Z",
-   "modo": "duoShowdown",
-   "tipo": "ranked",
-   "resultado": null,
-   "posicao": 2,
-   "trofeus": 4,
-   "brawler": "BROCK",
-   "mapa": "Acid Lakes",
-   "duracao": null,
-   "craque": false,
-   "aliados": [
-    "MORTIS",
-    "KIT"
-   ],
-   "rivais": [
-    "MICO",
-    "KIT",
-    "EDGAR",
-    "SANDY",
-    "THUNDER FROGS",
-    "EDGAR",
-    "BROCK",
-    "DYNAMIKE",
-    "BULL"
-   ]
   }
  ],
- "atualizado": "2026-12-30T03:33:29Z",
+ "atualizado": "2026-12-30T11:10:57Z",
  "missoes": {
   "dia": "2026-12-30",
   "lista": [
@@ -609,14 +597,14 @@
     "base": 592,
     "origem": "meta",
     "posicao_meta": 3,
-    "progresso": 0,
+    "progresso": 37,
     "feita": false
    },
    {
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 1,
+    "progresso": 2,
     "feita": false
    },
    {
@@ -624,7 +612,7 @@
     "modo": "knockout",
     "nome": "Vencer 3 no Nocaute",
     "alvo": 3,
-    "progresso": 0,
+    "progresso": 2,
     "feita": false
    }
   ],

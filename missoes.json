@@ -9,14 +9,14 @@
    "base": 592,
    "origem": "meta",
    "posicao_meta": 3,
-   "progresso": 0,
+   "progresso": 37,
    "feita": false
   },
   {
    "id": "variedade",
    "nome": "Vencer com 3 Brawlers diferentes",
    "alvo": 3,
-   "progresso": 1,
+   "progresso": 2,
    "feita": false
   },
   {
@@ -24,7 +24,7 @@
    "modo": "knockout",
    "nome": "Vencer 3 no Nocaute",
    "alvo": 3,
-   "progresso": 0,
+   "progresso": 2,
    "feita": false
   }
  ],
