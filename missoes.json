@@ -9,8 +9,8 @@
    "base": 592,
    "origem": "meta",
    "posicao_meta": 3,
-   "progresso": 37,
-   "feita": false
+   "progresso": 198,
+   "feita": true
   },
   {
    "id": "variedade",
@@ -24,12 +24,12 @@
    "modo": "knockout",
    "nome": "Vencer 3 no Nocaute",
    "alvo": 3,
-   "progresso": 2,
-   "feita": false
+   "progresso": 7,
+   "feita": true
   }
  ],
  "alvo": 100,
  "ajuste": "2026-12-30",
  "historico": [],
- "sequencia": 0
+ "sequencia": 1
 }

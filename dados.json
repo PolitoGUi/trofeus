@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71343,
- "recorde": 71343,
+ "trofeus": 71504,
+ "recorde": 71507,
  "vitorias": {
-  "3v3": 15457,
+  "3v3": 15466,
   "solo": 861,
   "duo": 1549
  },
@@ -13,10 +13,283 @@
   {
    "dia": "2026-12-30",
    "inicio": 71229,
-   "fim": 71343
+   "fim": 71504
   }
  ],
  "batalhas": [
+  {
+   "hora": "20261230T171947.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -3,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Puck City",
+   "duracao": 150,
+   "craque": false,
+   "aliados": [
+    "PIPER",
+    "POCO"
+   ],
+   "rivais": [
+    "CLANCY",
+    "STARR NOVA",
+    "GRIFF"
+   ]
+  },
+  {
+   "hora": "20261230T171616.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Puck City",
+   "duracao": 150,
+   "craque": false,
+   "aliados": [
+    "MAX",
+    "CARL"
+   ],
+   "rivais": [
+    "BYRON",
+    "EDGAR",
+    "EMZ"
+   ]
+  },
+  {
+   "hora": "20261230T171234.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -3,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Puck City",
+   "duracao": 130,
+   "craque": false,
+   "aliados": [
+    "BELLE",
+    "PAM"
+   ],
+   "rivais": [
+    "MANDY",
+    "GALE",
+    "BUZZ"
+   ]
+  },
+  {
+   "hora": "20261230T170946.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -3,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Pinball Dreams",
+   "duracao": 58,
+   "craque": false,
+   "aliados": [
+    "ALLI",
+    "KENJI"
+   ],
+   "rivais": [
+    "BULL",
+    "VINCE",
+    "THUNDER FROGS"
+   ]
+  },
+  {
+   "hora": "20261230T164618.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 20,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Think Ahead",
+   "duracao": 83,
+   "craque": false,
+   "aliados": [
+    "LEON",
+    "GRAY"
+   ],
+   "rivais": [
+    "BO",
+    "MICO",
+    "PIPER"
+   ]
+  },
+  {
+   "hora": "20261230T163755.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 20,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Think Ahead",
+   "duracao": 125,
+   "craque": false,
+   "aliados": [
+    "PIPER",
+    "NAJIA"
+   ],
+   "rivais": [
+    "NANI",
+    "RICO",
+    "PIPER"
+   ]
+  },
+  {
+   "hora": "20261230T121433.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 20,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Pinball Dreams",
+   "duracao": 58,
+   "craque": false,
+   "aliados": [
+    "CHUCK",
+    "STARR NOVA"
+   ],
+   "rivais": [
+    "SHELLY",
+    "FRANK",
+    "EDGAR"
+   ]
+  },
+  {
+   "hora": "20261230T121259.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 20,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Pinball Dreams",
+   "duracao": 150,
+   "craque": false,
+   "aliados": [
+    "VINCE",
+    "KENJI"
+   ],
+   "rivais": [
+    "THUNDER FROGS",
+    "SQUEAK",
+    "RICO"
+   ]
+  },
+  {
+   "hora": "20261230T115143.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 20,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Think Ahead",
+   "duracao": 84,
+   "craque": true,
+   "aliados": [
+    "MANDY",
+    "EDGAR"
+   ],
+   "rivais": [
+    "BUZZ",
+    "SIRIUS",
+    "SPIKE"
+   ]
+  },
+  {
+   "hora": "20261230T114950.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 20,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Think Ahead",
+   "duracao": 114,
+   "craque": true,
+   "aliados": [
+    "BYRON",
+    "MANDY"
+   ],
+   "rivais": [
+    "MANDY",
+    "THUNDER FROGS",
+    "BYRON"
+   ]
+  },
+  {
+   "hora": "20261230T113915.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 20,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Think Ahead",
+   "duracao": 121,
+   "craque": true,
+   "aliados": [
+    "CHESTER",
+    "EDGAR"
+   ],
+   "rivais": [
+    "TICK",
+    "PIERCE",
+    "BELLE"
+   ]
+  },
+  {
+   "hora": "20261230T113149.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "draw",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Pinball Dreams",
+   "duracao": 210,
+   "craque": false,
+   "aliados": [
+    "BIBI",
+    "SANDY"
+   ],
+   "rivais": [
+    "TRUNK",
+    "MORTIS",
+    "EL PRIMO"
+   ]
+  },
+  {
+   "hora": "20261230T111159.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 20,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Pinball Dreams",
+   "duracao": 156,
+   "craque": false,
+   "aliados": [
+    "EL PRIMO",
+    "GIGI"
+   ],
+   "rivais": [
+    "PIERCE",
+    "GRIFF",
+    "SURGE"
+   ]
+  },
   {
    "hora": "20261230T110837.000Z",
    "modo": "knockout",
@@ -268,324 +541,9 @@
     "KENJI",
     "COLETTE"
    ]
-  },
-  {
-   "hora": "20261229T170447.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 17,
-   "brawler": "BIBI",
-   "mapa": "Puck City",
-   "duracao": 150,
-   "craque": true,
-   "aliados": [
-    "FRANK",
-    "MELODIE"
-   ],
-   "rivais": [
-    "COLT",
-    "BIBI",
-    "MORTIS"
-   ]
-  },
-  {
-   "hora": "20261229T014521.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "BIBI",
-   "mapa": "Spiraling Out",
-   "duracao": 172,
-   "craque": false,
-   "aliados": [
-    "NAJIA",
-    "GRIFF"
-   ],
-   "rivais": [
-    "CHESTER",
-    "GRIFF",
-    "MINA"
-   ]
-  },
-  {
-   "hora": "20261229T014031.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 16,
-   "brawler": "BIBI",
-   "mapa": "Spiraling Out",
-   "duracao": 158,
-   "craque": false,
-   "aliados": [
-    "CROW",
-    "POCO"
-   ],
-   "rivais": [
-    "SAM",
-    "RICO",
-    "MANDY"
-   ]
-  },
-  {
-   "hora": "20261229T013643.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 15,
-   "brawler": "BIBI",
-   "mapa": "Spiraling Out",
-   "duracao": 180,
-   "craque": false,
-   "aliados": [
-    "STU",
-    "COLT"
-   ],
-   "rivais": [
-    "GRIFF",
-    "NORI",
-    "PAM"
-   ]
-  },
-  {
-   "hora": "20261229T012839.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 14,
-   "brawler": "BIBI",
-   "mapa": "Spiraling Out",
-   "duracao": 56,
-   "craque": true,
-   "aliados": [
-    "EMZ",
-    "SURGE"
-   ],
-   "rivais": [
-    "DYNAMIKE",
-    "MEG",
-    "BIBI"
-   ]
-  },
-  {
-   "hora": "20261229T005441.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -10,
-   "brawler": "BROCK",
-   "mapa": "Spiraling Out",
-   "duracao": 76,
-   "craque": false,
-   "aliados": [
-    "SURGE",
-    "EL PRIMO"
-   ],
-   "rivais": [
-    "FRANK",
-    "BROCK",
-    "SPIKE"
-   ]
-  },
-  {
-   "hora": "20261228T032311.000Z",
-   "modo": "duoShowdown",
-   "tipo": "ranked",
-   "resultado": null,
-   "posicao": 1,
-   "trofeus": 9,
-   "brawler": "BROCK",
-   "mapa": "Acid Lakes",
-   "duracao": null,
-   "craque": false,
-   "aliados": [
-    "KIT",
-    "MANDY"
-   ],
-   "rivais": [
-    "COLETTE",
-    "JESSIE",
-    "BROCK",
-    "CROW",
-    "MANDY",
-    "MANDY",
-    "REY",
-    "ALLI",
-    "RUBY"
-   ]
-  },
-  {
-   "hora": "20261228T031930.000Z",
-   "modo": "duoShowdown",
-   "tipo": "ranked",
-   "resultado": null,
-   "posicao": 1,
-   "trofeus": 9,
-   "brawler": "BROCK",
-   "mapa": "Acid Lakes",
-   "duracao": null,
-   "craque": false,
-   "aliados": [
-    "KIT",
-    "MANDY"
-   ],
-   "rivais": [
-    "BYRON",
-    "EDGAR",
-    "BROCK",
-    "COLT",
-    "STU",
-    "MORTIS",
-    "SPIKE",
-    "BYRON",
-    "BELLE"
-   ]
-  },
-  {
-   "hora": "20261228T031722.000Z",
-   "modo": "duoShowdown",
-   "tipo": "ranked",
-   "resultado": null,
-   "posicao": 3,
-   "trofeus": -5,
-   "brawler": "BROCK",
-   "mapa": "Acid Lakes",
-   "duracao": null,
-   "craque": false,
-   "aliados": [
-    "KIT",
-    "MANDY"
-   ],
-   "rivais": [
-    "JAE-YONG",
-    "RUFFS",
-    "TICK",
-    "BO",
-    "COLETTE",
-    "MICO",
-    "CROW",
-    "MANDY",
-    "EDGAR"
-   ]
-  },
-  {
-   "hora": "20261228T031310.000Z",
-   "modo": "duoShowdown",
-   "tipo": "ranked",
-   "resultado": null,
-   "posicao": 1,
-   "trofeus": 9,
-   "brawler": "BROCK",
-   "mapa": "Acid Lakes",
-   "duracao": null,
-   "craque": false,
-   "aliados": [
-    "EL PRIMO",
-    "KIT"
-   ],
-   "rivais": [
-    "DARRYL",
-    "KIT",
-    "NORI",
-    "GRAY",
-    "TARA",
-    "CARL",
-    "EDGAR",
-    "SURGE",
-    "RICO"
-   ]
-  },
-  {
-   "hora": "20261228T031052.000Z",
-   "modo": "duoShowdown",
-   "tipo": "ranked",
-   "resultado": null,
-   "posicao": 1,
-   "trofeus": 9,
-   "brawler": "BROCK",
-   "mapa": "Acid Lakes",
-   "duracao": null,
-   "craque": false,
-   "aliados": [
-    "EL PRIMO",
-    "KIT"
-   ],
-   "rivais": [
-    "MEG",
-    "EMZ",
-    "COLETTE",
-    "EDGAR",
-    "FRANK",
-    "LILY",
-    "SANDY",
-    "LILY",
-    "COLT"
-   ]
-  },
-  {
-   "hora": "20261228T030820.000Z",
-   "modo": "duoShowdown",
-   "tipo": "ranked",
-   "resultado": null,
-   "posicao": 3,
-   "trofeus": -1,
-   "brawler": "BROCK",
-   "mapa": "Acid Lakes",
-   "duracao": null,
-   "craque": false,
-   "aliados": [
-    "MORTIS",
-    "KIT"
-   ],
-   "rivais": [
-    "SURGE",
-    "AMBER",
-    "SQUEAK",
-    "EDGAR",
-    "POCO",
-    "PIPER",
-    "KIT",
-    "AMBER",
-    "PIPER"
-   ]
-  },
-  {
-   "hora": "20261228T030612.000Z",
-   "modo": "duoShowdown",
-   "tipo": "ranked",
-   "resultado": null,
-   "posicao": 4,
-   "trofeus": -11,
-   "brawler": "BROCK",
-   "mapa": "Acid Lakes",
-   "duracao": null,
-   "craque": false,
-   "aliados": [
-    "KIT",
-    "MORTIS"
-   ],
-   "rivais": [
-    "MORTIS",
-    "DYNAMIKE",
-    "BYRON",
-    "GRAY",
-    "BIBI",
-    "EDGAR",
-    "SURGE",
-    "CHARLIE",
-    "GALE"
-   ]
   }
  ],
- "atualizado": "2026-12-30T11:10:57Z",
+ "atualizado": "2026-12-30T17:56:55Z",
  "missoes": {
   "dia": "2026-12-30",
   "lista": [
@@ -597,8 +555,8 @@
     "base": 592,
     "origem": "meta",
     "posicao_meta": 3,
-    "progresso": 37,
-    "feita": false
+    "progresso": 198,
+    "feita": true
    },
    {
     "id": "variedade",
@@ -612,10 +570,10 @@
     "modo": "knockout",
     "nome": "Vencer 3 no Nocaute",
     "alvo": 3,
-    "progresso": 2,
-    "feita": false
+    "progresso": 7,
+    "feita": true
    }
   ],
-  "sequencia": 0
+  "sequencia": 1
  }
 }
