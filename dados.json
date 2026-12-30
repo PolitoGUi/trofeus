@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71504,
- "recorde": 71507,
+ "trofeus": 71551,
+ "recorde": 71551,
  "vitorias": {
-  "3v3": 15466,
+  "3v3": 15469,
   "solo": 861,
   "duo": 1549
  },
@@ -13,10 +13,73 @@
   {
    "dia": "2026-12-30",
    "inicio": 71229,
-   "fim": 71504
+   "fim": 71551
   }
  ],
  "batalhas": [
+  {
+   "hora": "20261230T180629.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 16,
+   "brawler": "SPIKE",
+   "mapa": "Puck City",
+   "duracao": 150,
+   "craque": false,
+   "aliados": [
+    "AMBER",
+    "BIBI"
+   ],
+   "rivais": [
+    "FRANK",
+    "BULL",
+    "LEON"
+   ]
+  },
+  {
+   "hora": "20261230T180249.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 16,
+   "brawler": "COLT",
+   "mapa": "Puck City",
+   "duracao": 132,
+   "craque": false,
+   "aliados": [
+    "BIBI",
+    "MORTIS"
+   ],
+   "rivais": [
+    "EMZ",
+    "FRANK",
+    "CORDELIUS"
+   ]
+  },
+  {
+   "hora": "20261230T175957.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 15,
+   "brawler": "COLT",
+   "mapa": "Puck City",
+   "duracao": 71,
+   "craque": true,
+   "aliados": [
+    "EMZ",
+    "BIBI"
+   ],
+   "rivais": [
+    "CLANCY",
+    "MORTIS",
+    "COLT"
+   ]
+  },
   {
    "hora": "20261230T171947.000Z",
    "modo": "brawlBall",
@@ -478,72 +541,9 @@
     "RICO",
     "COLT"
    ]
-  },
-  {
-   "hora": "20261229T180207.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 17,
-   "brawler": "COLT",
-   "mapa": "Human Nature",
-   "duracao": 49,
-   "craque": true,
-   "aliados": [
-    "LARRY & LAWRIE",
-    "TARA"
-   ],
-   "rivais": [
-    "FRANK",
-    "SURGE",
-    "EDGAR"
-   ]
-  },
-  {
-   "hora": "20261229T180023.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -9,
-   "brawler": "BIBI",
-   "mapa": "Human Nature",
-   "duracao": 86,
-   "craque": false,
-   "aliados": [
-    "DARRYL",
-    "RICO"
-   ],
-   "rivais": [
-    "GLOWY",
-    "BIBI",
-    "STU"
-   ]
-  },
-  {
-   "hora": "20261229T173250.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -9,
-   "brawler": "BIBI",
-   "mapa": "Human Nature",
-   "duracao": 38,
-   "craque": false,
-   "aliados": [
-    "TICK",
-    "MORTIS"
-   ],
-   "rivais": [
-    "STARR NOVA",
-    "KENJI",
-    "COLETTE"
-   ]
   }
  ],
- "atualizado": "2026-12-30T17:56:55Z",
+ "atualizado": "2026-12-30T18:09:38Z",
  "missoes": {
   "dia": "2026-12-30",
   "lista": [
@@ -562,8 +562,8 @@
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 2,
-    "feita": false
+    "progresso": 3,
+    "feita": true
    },
    {
     "id": "desafio",
