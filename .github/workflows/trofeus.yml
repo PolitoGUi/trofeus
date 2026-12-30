@@ -1,0 +1,166 @@
+# Ponte Brawl Stars -> dados.json (widget) e historico/AAAA-MM-DD.json (um retrato por dia) e partidas/AAAA-MM.jsonl
+# Caminho no repositório: .github/workflows/trofeus.yml
+# Precisa do secret BRAWL_TOKEN (Settings > Secrets and variables > Actions).
+# A chave da Supercell deve liberar o IP do proxy da RoyaleAPI: 45.79.218.79
+name: Troféus
+
+on:
+  workflow_dispatch: {}          # botão "Run workflow", para testar à mão
+  schedule:
+    - cron: "7,37 * * * *"       # a cada 30 min; o GitHub pode atrasar
+
+permissions:
+  contents: write                # só para gravar dados.json neste repositório
+
+concurrency:
+  group: trofeus
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Consultar a API e gravar dados.json
+        shell: python
+        env:
+          BRAWL_TOKEN: ${{ secrets.BRAWL_TOKEN }}
+          PLAYER_TAG: "229J09UU0"
+          API_BASE: "https://bsproxy.royaleapi.dev/v1"
+        run: |
+          import json, os, sys, urllib.error, urllib.request
+          from datetime import datetime, timezone
+          from zoneinfo import ZoneInfo
+
+          TOKEN = os.environ.get("BRAWL_TOKEN", "").strip()
+          TAG = os.environ["PLAYER_TAG"].strip().lstrip("#").upper()
+          BASE = os.environ["API_BASE"].rstrip("/")
+          ARQUIVO = "dados.json"
+
+          if not TOKEN:
+              sys.exit("Falta o secret BRAWL_TOKEN neste repositório.")
+
+          def consultar(caminho):
+              req = urllib.request.Request(BASE + caminho, headers={
+                  "Authorization": "Bearer " + TOKEN,
+                  "Accept": "application/json",
+                  "User-Agent": "trofeus-widget/1.0",
+              })
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  corpo = e.read(300).decode("utf-8", "replace")
+                  raise RuntimeError(f"HTTP {e.code} em {caminho}: {corpo}") from None
+              except (urllib.error.URLError, TimeoutError, ValueError) as e:
+                  raise RuntimeError(f"Falha em {caminho}: {e}") from None
+
+          try:
+              p = consultar(f"/players/%23{TAG}")
+              trofeus = int(p["trophies"])
+          except (RuntimeError, KeyError) as e:
+              sys.exit(f"Perfil não lido, dados.json ficou como estava. {e}")
+
+          try:
+              with open(ARQUIVO, encoding="utf-8") as f:
+                  antes = json.load(f)
+          except (FileNotFoundError, ValueError):
+              antes = {}
+
+          def nome(j):
+              return (j.get("brawler") or (j.get("brawlers") or [{}])[0]).get("name")
+
+          def lados(b):
+              # Só os nomes dos Brawlers de cada lado, para estudar sinergias e counters.
+              times = b.get("teams") or [[j] for j in b.get("players", [])]
+              eu = [t for t in times if any(j.get("tag") == "#" + TAG for j in t)]
+              return ([nome(j) for t in eu for j in t if j.get("tag") != "#" + TAG],
+                      [nome(j) for t in times if t not in eu for j in t])
+
+          def meu_brawler(b):
+              jogadores = [j for time in b.get("teams", []) for j in time] + b.get("players", [])
+              for j in jogadores:
+                  if j.get("tag") == "#" + TAG:
+                      return nome(j)
+              return None
+
+          # Batalhas são um extra: se falharem, mantém as anteriores.
+          # Nomes e tags dos outros jogadores não são gravados.
+          try:
+              batalhas = []
+              for item in consultar(f"/players/%23{TAG}/battlelog").get("items", [])[:25]:
+                  b = item.get("battle", {})
+                  batalhas.append({
+                      "hora": item.get("battleTime"),
+                      "modo": b.get("mode") or item.get("event", {}).get("mode"),
+                      "tipo": b.get("type"),
+                      "resultado": b.get("result"),
+                      "posicao": b.get("rank"),
+                      "trofeus": b.get("trophyChange"),
+                      "brawler": meu_brawler(b),
+                      "mapa": item.get("event", {}).get("map"),
+                      "duracao": b.get("duration"),
+                      "craque": (b.get("starPlayer") or {}).get("tag") == "#" + TAG,
+                      "aliados": lados(b)[0],
+                      "rivais": lados(b)[1],
+                  })
+          except RuntimeError as e:
+              print("Aviso, batalhas não lidas:", e)
+              batalhas = antes.get("batalhas", [])
+
+          # Ganho por dia: cada dia parte de onde o anterior terminou.
+          agora = datetime.now(timezone.utc)
+          hoje = agora.astimezone(ZoneInfo("America/Sao_Paulo")).date().isoformat()
+          dias = antes.get("dias", [])[-60:]
+          if dias and dias[-1]["dia"] == hoje:
+              dias[-1]["fim"] = trofeus
+          else:
+              dias.append({"dia": hoje, "inicio": dias[-1]["fim"] if dias else trofeus, "fim": trofeus})
+
+          novo = {
+              "tag": "#" + TAG,
+              "nome": p.get("name"),
+              "trofeus": trofeus,
+              "recorde": p.get("highestTrophies"),
+              "vitorias": {"3v3": p.get("3vs3Victories"), "solo": p.get("soloVictories"), "duo": p.get("duoVictories")},
+              "brawlers": len(p.get("brawlers", [])),
+              "dias": dias,
+              "batalhas": batalhas,
+              "atualizado": agora.strftime("%Y-%m-%dT%H:%M:%SZ"),
+          }
+          with open(ARQUIVO, "w", encoding="utf-8") as f:
+              json.dump(novo, f, ensure_ascii=False, indent=1)
+
+          # Arquivo permanente de partidas, um por mês, sem repetir as já gravadas.
+          os.makedirs("partidas", exist_ok=True)
+          novas = 0
+          for b in sorted((b for b in batalhas if b.get("hora")), key=lambda b: b["hora"]):
+              caminho = f"partidas/{b['hora'][:4]}-{b['hora'][4:6]}.jsonl"
+              vistas = set()
+              if os.path.exists(caminho):
+                  with open(caminho, encoding="utf-8") as f:
+                      vistas = {json.loads(l)["hora"] for l in f if l.strip()}
+              if b["hora"] not in vistas:
+                  with open(caminho, "a", encoding="utf-8") as f:
+                      f.write(json.dumps(b, ensure_ascii=False, separators=(",", ":")) + "\n")
+                  novas += 1
+
+          # Retrato do dia: um arquivo por data, regravado até a meia-noite.
+          # Guarda todos os campos que a API der para cada Brawler; itens viram listas de ids.
+          def compacto(b):
+              return {k: [x.get("id") if isinstance(x, dict) else x for x in v] if isinstance(v, list) else v for k, v in b.items()}
+
+          os.makedirs("historico", exist_ok=True)
+          retrato = {k: novo[k] for k in ("tag", "trofeus", "recorde", "vitorias", "atualizado")}
+          retrato["brawlers"] = [compacto(b) for b in p.get("brawlers", [])]
+          with open(f"historico/{hoje}.json", "w", encoding="utf-8") as f:
+              json.dump(retrato, f, ensure_ascii=False, separators=(",", ":"))
+          print(f"OK: {novo['nome']}, {trofeus} troféus, recorde {novo['recorde']}, {len(batalhas)} batalhas lidas, {novas} novas no arquivo.")
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados.json historico partidas
+          git diff --cached --quiet || { git commit -m "Atualiza dados"; git push; }
