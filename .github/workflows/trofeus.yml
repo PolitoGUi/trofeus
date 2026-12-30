@@ -1,4 +1,5 @@
 # Ponte Brawl Stars -> dados.json (widget) e historico/AAAA-MM-DD.json (um retrato por dia) e partidas/AAAA-MM.jsonl
+# As missões do dia ficam em missoes.json e o meta em meta.json.
 # Caminho no repositório: .github/workflows/trofeus.yml
 # Precisa do secret BRAWL_TOKEN (Settings > Secrets and variables > Actions).
 # A chave da Supercell deve liberar o IP do proxy da RoyaleAPI: 45.79.218.79
@@ -18,7 +19,7 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 
@@ -29,8 +30,9 @@ jobs:
           PLAYER_TAG: "229J09UU0"
           API_BASE: "https://bsproxy.royaleapi.dev/v1"
         run: |
-          import json, os, sys, urllib.error, urllib.request
-          from datetime import datetime, timezone
+          import json, os, random, sys, time, urllib.error, urllib.request
+          from concurrent.futures import ThreadPoolExecutor
+          from datetime import date, datetime, timedelta, timezone
           from zoneinfo import ZoneInfo
 
           TOKEN = os.environ.get("BRAWL_TOKEN", "").strip()
@@ -129,8 +131,6 @@ jobs:
               "batalhas": batalhas,
               "atualizado": agora.strftime("%Y-%m-%dT%H:%M:%SZ"),
           }
-          with open(ARQUIVO, "w", encoding="utf-8") as f:
-              json.dump(novo, f, ensure_ascii=False, indent=1)
 
           # Arquivo permanente de partidas, um por mês, sem repetir as já gravadas.
           os.makedirs("partidas", exist_ok=True)
@@ -156,11 +156,215 @@ jobs:
           retrato["brawlers"] = [compacto(b) for b in p.get("brawlers", [])]
           with open(f"historico/{hoje}.json", "w", encoding="utf-8") as f:
               json.dump(retrato, f, ensure_ascii=False, separators=(",", ":"))
+          # ---------- Meta ----------
+          # Medido uma vez por dia nas partidas 3v3 recentes do top 200 global, pela API oficial.
+          # Só ficam gravadas contagens por Brawler: nenhum nome ou tag de jogador.
+          # Até haver medição própria, vale esta ordem, tirada de listas públicas de dezembro de 2026.
+          META_INICIAL = ["THUNDER FROGS", "REY", "RUBY", "VINCE", "STARR NOVA", "DAMIAN", "COSMO", "BOLT", "MR. P", "CHUCK"]
+
+          def ler_meta():
+              try:
+                  with open("meta.json", encoding="utf-8") as f:
+                      return json.load(f)
+              except (FileNotFoundError, ValueError):
+                  return {"tentativa": None, "medido": None, "partidas": 0, "contas": {}}
+
+          def medir_meta():
+              meta = ler_meta()
+              if meta["tentativa"] == hoje:
+                  return meta
+              meta["tentativa"] = hoje
+              desde = meta["medido"] or "00000000T000000.000Z"
+              inicio, erros, vistas, soma = time.monotonic(), 0, set(), {}
+
+              def registro(tag):
+                  if time.monotonic() - inicio > 150:
+                      return tag, None
+                  try:
+                      return tag, consultar(f"/players/%23{tag.lstrip('#')}/battlelog").get("items", [])
+                  except RuntimeError:
+                      return tag, None
+
+              try:
+                  tags = [j["tag"] for j in consultar("/rankings/global/players").get("items", [])][:200]
+                  with ThreadPoolExecutor(4) as grupo:
+                      for tag, itens in grupo.map(registro, tags):
+                          erros += itens is None
+                          for item in itens or []:
+                              b, hora = item.get("battle", {}), item.get("battleTime", "")
+                              times = b.get("teams") or []
+                              if hora <= desde or b.get("type") == "friendly" or b.get("result") not in ("victory", "defeat") or [len(t) for t in times] != [3, 3]:
+                                  continue
+                              chave = (hora, tuple(sorted(j.get("tag", "") for t in times for j in t)))
+                              if chave in vistas:
+                                  continue
+                              vistas.add(chave)
+                              for t in times:
+                                  ganhou = any(j.get("tag") == tag for j in t) == (b["result"] == "victory")
+                                  for j in t:
+                                      c = soma.setdefault(nome(j), [0, 0])
+                                      c[0] += 1
+                                      c[1] += ganhou
+              except Exception as e:
+                  print("Aviso, meta não medido:", type(e).__name__, e)
+              if len(vistas) >= 300:                  # menos que isso não diz nada: fica a medição anterior
+                  contas = {k: [round(x * 0.8, 1) for x in v] for k, v in meta["contas"].items()}   # o passado perde peso
+                  for k, (n, v) in soma.items():
+                      a = contas.get(k, [0, 0])
+                      contas[k] = [round(a[0] + n, 1), round(a[1] + v, 1)]
+                  meta.update(contas=contas, partidas=len(vistas), medido=agora.strftime("%Y%m%dT%H%M%S.000Z"))
+              print(f"Meta: {len(vistas)} partidas novas, {erros} registros sem resposta.")
+              with open("meta.json", "w", encoding="utf-8") as f:
+                  json.dump(meta, f, ensure_ascii=False, separators=(",", ":"))
+              return meta
+
+          def ordem_do_meta(meta):
+              if not meta["contas"]:
+                  return META_INICIAL
+              # Win rate puxado para 50%: com poucas partidas, o Brawler não sobe na lista.
+              nota = {k: (v + 40) / (n + 80) for k, (n, v) in meta["contas"].items() if k}
+              return sorted(nota, key=nota.get, reverse=True)
+
+          # ---------- Missões do dia ----------
+          # Sorteadas na primeira coleta do dia e guardadas em missoes.json, para não mudarem depois.
+          FUSO = ZoneInfo("America/Sao_Paulo")
+          MODOS = {"gemGrab": "Pique-Gema", "brawlBall": "Fute-Brawl", "knockout": "Nocaute", "hotZone": "Zona Estratégica",
+                   "bounty": "Caça-Estrelas", "heist": "Roubo", "duoShowdown": "Combate Duplo", "soloShowdown": "Combate Solo"}
+
+          def dia_local(hora):
+              return datetime.strptime(hora[:15], "%Y%m%dT%H%M%S").replace(tzinfo=timezone.utc).astimezone(FUSO).date().isoformat()
+
+          def ler_partidas():
+              # Os dois últimos arquivos mensais bastam para as contas de 14 dias.
+              tudo = []
+              for n in sorted(os.listdir("partidas"))[-2:]:
+                  with open(os.path.join("partidas", n), encoding="utf-8") as f:
+                      tudo += [json.loads(l) for l in f if l.strip()]
+              for b in tudo:
+                  b["dia"] = dia_local(b["hora"])
+              return tudo
+
+          def venceu(b):
+              return b.get("resultado") == "victory" or (b.get("resultado") is None and (b.get("trofeus") or 0) > 0)
+
+          def modos_no_ar():
+              try:
+                  lista, limite = [], agora + timedelta(hours=8)
+                  for e in consultar("/events/rotation"):
+                      fim = datetime.strptime(e["endTime"][:15], "%Y%m%dT%H%M%S").replace(tzinfo=timezone.utc)
+                      if e["event"].get("mode") in MODOS and fim >= limite:
+                          lista.append(e["event"]["mode"])
+                  if lista:
+                      return sorted(set(lista))
+              except Exception as e:
+                  print("Aviso, rotação de eventos não lida:", e)
+              return ["gemGrab", "brawlBall", "knockout"]
+
+          def conferir(lista, dia, partidas, atuais):
+              # A missão principal usa os troféus do Brawler, então vale mesmo que alguma partida escape do registro.
+              do_dia = [b for b in partidas if b["dia"] == dia]
+              depois = [b for b in partidas if b["dia"] > dia]
+              for m in lista:
+                  if m["id"] == "principal":
+                      extra = sum(b.get("trofeus") or 0 for b in depois if b["brawler"] == m["brawler"])
+                      m["progresso"] = atuais.get(m["brawler"], m["base"]) - extra - m["base"]
+                  elif m["id"] == "variedade":
+                      m["progresso"] = len({b["brawler"] for b in do_dia if venceu(b)})
+                  else:
+                      m["progresso"] = sum(venceu(b) and b["modo"] == m["modo"] for b in do_dia)
+                  m["feita"] = m.get("feita", False) or m["progresso"] >= m["alvo"]
+
+          def sequencia(historico, feita_hoje):
+              # Dias seguidos com a principal feita. Um dia perdido por semana é perdoado, com ou sem jogo.
+              por_dia, total, perdao = {h["dia"]: h for h in historico}, int(feita_hoje), None
+              d = date.fromisoformat(hoje) - timedelta(days=1)
+              while d.isoformat() in por_dia:
+                  h = por_dia[d.isoformat()]
+                  if h["principal"]:
+                      total += 1
+                  elif perdao is None or (perdao - d).days >= 7:
+                      perdao = d
+                  else:
+                      break
+                  d -= timedelta(days=1)
+              return total
+
+          def cuidar_das_missoes():
+              try:
+                  with open("missoes.json", encoding="utf-8") as f:
+                      q = json.load(f)
+              except FileNotFoundError:
+                  q = {"dia": None, "lista": [], "alvo": 100, "ajuste": hoje, "historico": []}
+              partidas = ler_partidas()
+              brawlers = p.get("brawlers", [])
+              atuais = {b["name"]: b["trophies"] for b in brawlers}
+
+              if q["dia"] and q["dia"] != hoje:      # fecha o dia anterior
+                  conferir(q["lista"], q["dia"], partidas, atuais)
+                  q["historico"].append({"dia": q["dia"], "jogou": any(b["dia"] == q["dia"] for b in partidas),
+                                         "principal": q["lista"][0]["feita"], "feitas": sum(m["feita"] for m in q["lista"]),
+                                         "brawler": q["lista"][0]["brawler"], "alvo": q["lista"][0]["alvo"], "ganho": q["lista"][0]["progresso"]})
+                  # Difícil demais por duas semanas: a meta cai 20. Só contam os dias em que houve jogo.
+                  if (date.fromisoformat(hoje) - date.fromisoformat(q["ajuste"])).days >= 14:
+                      jogados = [h for h in q["historico"] if h["dia"] >= q["ajuste"] and h["jogou"]]
+                      if len(jogados) >= 5 and sum(h["principal"] for h in jogados) < len(jogados) / 2:
+                          q["alvo"] = max(40, q["alvo"] - 20)
+                      q["ajuste"] = hoje
+
+              if q["dia"] != hoje:                   # sorteia o novo dia
+                  recentes = {h["brawler"] for h in q["historico"][-14:]}
+                  prontos = [b for b in brawlers if b["power"] == 11 and b["trophies"] < 1000] or [b for b in brawlers if b["power"] == 11] or brawlers
+                  urna = [b for b in prontos if b["name"] not in recentes] or prontos
+                  # 3 em cada 5 dias a missão vem do meta: um dos 5 mais bem colocados que ainda estão na urna.
+                  # Nos outros, qualquer um pode sair, com mais chance para quem tem menos troféus.
+                  ordem = ordem_do_meta(medir_meta())
+                  posicao = {n: i + 1 for i, n in enumerate(ordem)}
+                  fortes = sorted((x for x in urna if posicao.get(x["name"], 999) <= 30), key=lambda x: posicao[x["name"]])[:5]
+                  do_meta = bool(fortes) and (not q["historico"] or random.random() < 0.6)
+                  if do_meta and not q["historico"]:
+                      # A primeira missão é com os Thunder Frogs, a pedido; se não der, com o melhor do meta.
+                      b = next((x for x in urna if x["name"] == "THUNDER FROGS"), fortes[0])
+                  elif do_meta:
+                      b = random.choices(fortes, weights=[5, 4, 3, 2, 1][:len(fortes)])[0]
+                  else:
+                      b = random.choices(urna, weights=[max(50, 1000 - x["trophies"]) for x in urna])[0]
+                  ja_hoje = sum(x.get("trofeus") or 0 for x in partidas if x["dia"] == hoje and x["brawler"] == b["name"])
+                  desde = (date.fromisoformat(hoje) - timedelta(days=14)).isoformat()
+                  usados = [x["modo"] for x in partidas if x["dia"] >= desde]
+                  opcoes = modos_no_ar()
+                  menos = min(usados.count(m) for m in opcoes)
+                  modo = random.choice([m for m in opcoes if usados.count(m) == menos])
+                  q["dia"], q["lista"] = hoje, [
+                      {"id": "principal", "brawler": b["name"], "nome": b["name"].title(), "alvo": q["alvo"], "base": b["trophies"] - ja_hoje,
+                       "origem": "meta" if do_meta else "sorteio", "posicao_meta": posicao.get(b["name"])},
+                      {"id": "variedade", "nome": "Vencer com 3 Brawlers diferentes", "alvo": 3},
+                      {"id": "desafio", "modo": modo, "nome": "Vencer 3 no " + MODOS[modo] if modo not in ("hotZone",) else "Vencer 3 na " + MODOS[modo], "alvo": 3},
+                  ]
+
+              conferir(q["lista"], hoje, partidas, atuais)
+              q["sequencia"] = sequencia(q["historico"], q["lista"][0]["feita"])
+              with open("missoes.json", "w", encoding="utf-8") as f:
+                  json.dump(q, f, ensure_ascii=False, indent=1)
+              return {k: q[k] for k in ("dia", "lista", "sequencia")}
+
+          # Missões são um extra: se falharem, os troféus continuam atualizando.
+          try:
+              novo["missoes"] = cuidar_das_missoes()
+              m = novo["missoes"]["lista"][0]
+              print(f"Missão ({m.get('origem')}): +{m['alvo']} com {m['nome']}, {m['progresso']} até agora. Sequência: {novo['missoes']['sequencia']}.")
+          except Exception as e:
+              print("Aviso, missões não atualizadas:", type(e).__name__, e)
+              if "missoes" in antes:
+                  novo["missoes"] = antes["missoes"]
+
+          with open(ARQUIVO, "w", encoding="utf-8") as f:
+              json.dump(novo, f, ensure_ascii=False, indent=1)
           print(f"OK: {novo['nome']}, {trofeus} troféus, recorde {novo['recorde']}, {len(batalhas)} batalhas lidas, {novas} novas no arquivo.")
 
       - name: Salvar no repositório
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dados.json historico partidas
-          git diff --cached --quiet || { git commit -m "Atualiza dados"; git push; }
+          git add -A dados.json historico partidas
+          for f in missoes.json meta.json; do if [ -f $f ]; then git add $f; fi; done
+          git diff --cached --quiet || { git commit -m "Atualiza dados"; git pull --rebase; git push; }
