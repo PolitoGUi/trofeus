@@ -9,7 +9,7 @@
    "base": 592,
    "origem": "meta",
    "posicao_meta": 3,
-   "progresso": 198,
+   "progresso": 216,
    "feita": true
   },
   {
@@ -24,7 +24,7 @@
    "modo": "knockout",
    "nome": "Vencer 3 no Nocaute",
    "alvo": 3,
-   "progresso": 7,
+   "progresso": 8,
    "feita": true
   }
  ],

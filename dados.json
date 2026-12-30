@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71551,
- "recorde": 71551,
+ "trofeus": 71569,
+ "recorde": 71569,
  "vitorias": {
-  "3v3": 15469,
+  "3v3": 15471,
   "solo": 861,
   "duo": 1549
  },
@@ -13,10 +13,73 @@
   {
    "dia": "2026-12-30",
    "inicio": 71229,
-   "fim": 71551
+   "fim": 71569
   }
  ],
  "batalhas": [
+  {
+   "hora": "20261230T221113.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 11,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Think Ahead",
+   "duracao": 61,
+   "craque": true,
+   "aliados": [
+    "RUFFS",
+    "GRAY"
+   ],
+   "rivais": [
+    "LEON",
+    "RUBY",
+    "REY"
+   ]
+  },
+  {
+   "hora": "20261230T220913.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Pinball Dreams",
+   "duracao": 47,
+   "craque": false,
+   "aliados": [
+    "DAMIAN",
+    "SIRIUS"
+   ],
+   "rivais": [
+    "DARRYL",
+    "GENE",
+    "ROSA"
+   ]
+  },
+  {
+   "hora": "20261230T220727.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -3,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Pinball Dreams",
+   "duracao": 66,
+   "craque": false,
+   "aliados": [
+    "BIBI",
+    "KAZE"
+   ],
+   "rivais": [
+    "LOU",
+    "NORI",
+    "SURGE"
+   ]
+  },
   {
    "hora": "20261230T180629.000Z",
    "modo": "brawlBall",
@@ -478,72 +541,9 @@
     "FANG",
     "BULL"
    ]
-  },
-  {
-   "hora": "20261230T031530.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 15,
-   "brawler": "COLT",
-   "mapa": "Human Nature",
-   "duracao": 49,
-   "craque": false,
-   "aliados": [
-    "SURGE",
-    "COLETTE"
-   ],
-   "rivais": [
-    "MORTIS",
-    "BIBI",
-    "COLT"
-   ]
-  },
-  {
-   "hora": "20261230T031342.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 14,
-   "brawler": "COLT",
-   "mapa": "Human Nature",
-   "duracao": 41,
-   "craque": false,
-   "aliados": [
-    "GUS",
-    "CROW"
-   ],
-   "rivais": [
-    "SAM",
-    "CLANCY",
-    "EDGAR"
-   ]
-  },
-  {
-   "hora": "20261229T180544.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 13,
-   "brawler": "COLT",
-   "mapa": "Human Nature",
-   "duracao": 154,
-   "craque": false,
-   "aliados": [
-    "RICO",
-    "EDGAR"
-   ],
-   "rivais": [
-    "SHELLY",
-    "RICO",
-    "COLT"
-   ]
   }
  ],
- "atualizado": "2026-12-30T18:41:21Z",
+ "atualizado": "2026-12-30T22:11:47Z",
  "missoes": {
   "dia": "2026-12-30",
   "lista": [
@@ -555,7 +555,7 @@
     "base": 592,
     "origem": "meta",
     "posicao_meta": 3,
-    "progresso": 198,
+    "progresso": 216,
     "feita": true
    },
    {
@@ -570,7 +570,7 @@
     "modo": "knockout",
     "nome": "Vencer 3 no Nocaute",
     "alvo": 3,
-    "progresso": 7,
+    "progresso": 8,
     "feita": true
    }
   ],
