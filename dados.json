@@ -1,7 +1,7 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71948,
+ "trofeus": 71947,
  "recorde": 71948,
  "vitorias": {
   "3v3": 15505,
@@ -18,10 +18,31 @@
   {
    "dia": "2026-12-31",
    "inicio": 71591,
-   "fim": 71948
+   "fim": 71947
   }
  ],
  "batalhas": [
+  {
+   "hora": "20261231T232624.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -1,
+   "brawler": "RUBY",
+   "mapa": "Puck City",
+   "duracao": 32,
+   "craque": false,
+   "aliados": [
+    "MANDY",
+    "FANG"
+   ],
+   "rivais": [
+    "BULL",
+    "MANDY",
+    "GRIFF"
+   ]
+  },
   {
    "hora": "20261231T232331.000Z",
    "modo": "brawlBall",
@@ -528,30 +549,9 @@
     "JACKY",
     "COLT"
    ]
-  },
-  {
-   "hora": "20261231T131628.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -8,
-   "brawler": "COLT",
-   "mapa": "Pinhole Punt",
-   "duracao": 48,
-   "craque": false,
-   "aliados": [
-    "EL PRIMO",
-    "EDGAR"
-   ],
-   "rivais": [
-    "KENJI",
-    "BULL",
-    "CHESTER"
-   ]
   }
  ],
- "atualizado": "2026-12-31T23:23:40Z",
+ "atualizado": "2026-12-31T23:27:44Z",
  "missoes": {
   "dia": "2026-12-31",
   "lista": [
