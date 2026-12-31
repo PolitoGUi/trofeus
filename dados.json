@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71740,
- "recorde": 71740,
+ "trofeus": 71825,
+ "recorde": 71825,
  "vitorias": {
-  "3v3": 15489,
+  "3v3": 15495,
   "solo": 864,
   "duo": 1549
  },
@@ -18,10 +18,136 @@
   {
    "dia": "2026-12-31",
    "inicio": 71591,
-   "fim": 71740
+   "fim": 71825
   }
  ],
  "batalhas": [
+  {
+   "hora": "20261231T202602.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 17,
+   "brawler": "RUBY",
+   "mapa": "Puck City",
+   "duracao": 146,
+   "craque": true,
+   "aliados": [
+    "BELLE",
+    "SHELLY"
+   ],
+   "rivais": [
+    "PEARL",
+    "TICK",
+    "DARRYL"
+   ]
+  },
+  {
+   "hora": "20261231T202305.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 16,
+   "brawler": "RUBY",
+   "mapa": "Puck City",
+   "duracao": 63,
+   "craque": false,
+   "aliados": [
+    "BIBI",
+    "LEON"
+   ],
+   "rivais": [
+    "BERRY",
+    "FANG",
+    "COLT"
+   ]
+  },
+  {
+   "hora": "20261231T202105.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 15,
+   "brawler": "RUBY",
+   "mapa": "Puck City",
+   "duracao": 93,
+   "craque": true,
+   "aliados": [
+    "REY",
+    "GENE"
+   ],
+   "rivais": [
+    "EVE",
+    "TICK",
+    "TARA"
+   ]
+  },
+  {
+   "hora": "20261231T201905.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 14,
+   "brawler": "RUBY",
+   "mapa": "Puck City",
+   "duracao": 150,
+   "craque": true,
+   "aliados": [
+    "MR. P",
+    "OLLIE"
+   ],
+   "rivais": [
+    "PEARL",
+    "POCO",
+    "CARL"
+   ]
+  },
+  {
+   "hora": "20261231T201601.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 13,
+   "brawler": "RUBY",
+   "mapa": "Puck City",
+   "duracao": 98,
+   "craque": true,
+   "aliados": [
+    "THUNDER FROGS",
+    "FRANK"
+   ],
+   "rivais": [
+    "OLLIE",
+    "BERRY",
+    "BONNIE"
+   ]
+  },
+  {
+   "hora": "20261231T201307.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "COLT",
+   "mapa": "Pinhole Punt",
+   "duracao": 109,
+   "craque": false,
+   "aliados": [
+    "EDGAR",
+    "RICO"
+   ],
+   "rivais": [
+    "SURGE",
+    "MORTIS",
+    "STU"
+   ]
+  },
   {
    "hora": "20261231T193755.000Z",
    "modo": "knockout",
@@ -429,135 +555,9 @@
     "EMZ",
     "SURGE"
    ]
-  },
-  {
-   "hora": "20261231T023900.000Z",
-   "modo": "knockout",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "COLT",
-   "mapa": "Flaring Phoenix",
-   "duracao": 172,
-   "craque": true,
-   "aliados": [
-    "GROM",
-    "MANDY"
-   ],
-   "rivais": [
-    "EMZ",
-    "EDGAR",
-    "THUNDER FROGS"
-   ]
-  },
-  {
-   "hora": "20261231T023448.000Z",
-   "modo": "knockout",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "SPIKE",
-   "mapa": "Flaring Phoenix",
-   "duracao": 150,
-   "craque": false,
-   "aliados": [
-    "GROM",
-    "MANDY"
-   ],
-   "rivais": [
-    "CROW",
-    "RICO",
-    "PENNY"
-   ]
-  },
-  {
-   "hora": "20261231T023114.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "BIBI",
-   "mapa": "Super Beach",
-   "duracao": 150,
-   "craque": false,
-   "aliados": [
-    "EMZ",
-    "GRIFF"
-   ],
-   "rivais": [
-    "GRIFF",
-    "BIBI",
-    "POCO"
-   ]
-  },
-  {
-   "hora": "20261231T022750.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "BIBI",
-   "mapa": "Super Beach",
-   "duracao": 100,
-   "craque": false,
-   "aliados": [
-    "EMZ",
-    "GRIFF"
-   ],
-   "rivais": [
-    "EMZ",
-    "NORI",
-    "NITA"
-   ]
-  },
-  {
-   "hora": "20261231T022505.000Z",
-   "modo": "bounty",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "BROCK",
-   "mapa": "Dry Season",
-   "duracao": 120,
-   "craque": false,
-   "aliados": [
-    "BYRON",
-    "MANDY"
-   ],
-   "rivais": [
-    "BELLE",
-    "BROCK",
-    "BEA"
-   ]
-  },
-  {
-   "hora": "20261231T022159.000Z",
-   "modo": "knockout",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 11,
-   "brawler": "MICO",
-   "mapa": "Jungle Top",
-   "duracao": 78,
-   "craque": false,
-   "aliados": [
-    "THUNDER FROGS",
-    "PIPER"
-   ],
-   "rivais": [
-    "WENDY",
-    "TICK",
-    "MORTIS"
-   ]
   }
  ],
- "atualizado": "2026-12-31T19:38:17Z",
+ "atualizado": "2026-12-31T20:26:34Z",
  "missoes": {
   "dia": "2026-12-31",
   "lista": [
@@ -576,7 +576,7 @@
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 3,
+    "progresso": 4,
     "feita": true
    },
    {
