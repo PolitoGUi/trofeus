@@ -1,11 +1,11 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71591,
- "recorde": 71591,
+ "trofeus": 71696,
+ "recorde": 71696,
  "vitorias": {
-  "3v3": 15479,
-  "solo": 861,
+  "3v3": 15486,
+  "solo": 862,
   "duo": 1549
  },
  "brawlers": 111,
@@ -18,10 +18,223 @@
   {
    "dia": "2026-12-31",
    "inicio": 71591,
-   "fim": 71591
+   "fim": 71696
   }
  ],
  "batalhas": [
+  {
+   "hora": "20261231T121757.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 14,
+   "brawler": "COLETTE",
+   "mapa": "Pinhole Punt",
+   "duracao": 99,
+   "craque": false,
+   "aliados": [
+    "MORTIS",
+    "MANDY"
+   ],
+   "rivais": [
+    "EDGAR",
+    "COLT",
+    "MORTIS"
+   ]
+  },
+  {
+   "hora": "20261231T121542.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 13,
+   "brawler": "COLETTE",
+   "mapa": "Pinhole Punt",
+   "duracao": 144,
+   "craque": false,
+   "aliados": [
+    "FANG",
+    "POCO"
+   ],
+   "rivais": [
+    "MELODIE",
+    "MANDY",
+    "GRIFF"
+   ]
+  },
+  {
+   "hora": "20261231T121119.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 17,
+   "brawler": "COLETTE",
+   "mapa": "Puck City",
+   "duracao": 149,
+   "craque": false,
+   "aliados": [
+    "NITA",
+    "CHUCK"
+   ],
+   "rivais": [
+    "COSMO",
+    "SHELLY",
+    "FANG"
+   ]
+  },
+  {
+   "hora": "20261231T120812.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 16,
+   "brawler": "COLETTE",
+   "mapa": "Puck City",
+   "duracao": 52,
+   "craque": false,
+   "aliados": [
+    "BO",
+    "EMZ"
+   ],
+   "rivais": [
+    "TRUNK",
+    "MANDY",
+    "EL PRIMO"
+   ]
+  },
+  {
+   "hora": "20261231T120635.000Z",
+   "modo": "soloShowdown",
+   "tipo": "ranked",
+   "resultado": null,
+   "posicao": 1,
+   "trofeus": 13,
+   "brawler": "COLETTE",
+   "mapa": "Hot Maze",
+   "duracao": null,
+   "craque": false,
+   "aliados": [],
+   "rivais": [
+    "EDGAR",
+    "MR. P",
+    "PAM",
+    "JESSIE",
+    "OTIS",
+    "NITA",
+    "RICO",
+    "SHELLY",
+    "POCO"
+   ]
+  },
+  {
+   "hora": "20261231T120411.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -2,
+   "brawler": "COLETTE",
+   "mapa": "Jungle Top",
+   "duracao": 120,
+   "craque": false,
+   "aliados": [
+    "BROCK",
+    "BELLE"
+   ],
+   "rivais": [
+    "LEON",
+    "MANDY",
+    "GUS"
+   ]
+  },
+  {
+   "hora": "20261231T120121.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -2,
+   "brawler": "COLETTE",
+   "mapa": "Pinhole Punt",
+   "duracao": 81,
+   "craque": false,
+   "aliados": [
+    "CLANCY",
+    "MOE"
+   ],
+   "rivais": [
+    "POCO",
+    "LARRY & LAWRIE",
+    "ALLI"
+   ]
+  },
+  {
+   "hora": "20261231T115926.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 13,
+   "brawler": "COLETTE",
+   "mapa": "Pinhole Punt",
+   "duracao": 34,
+   "craque": false,
+   "aliados": [
+    "FRANK",
+    "CLANCY"
+   ],
+   "rivais": [
+    "EL PRIMO",
+    "POCO",
+    "SAM"
+   ]
+  },
+  {
+   "hora": "20261231T115809.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 12,
+   "brawler": "COLETTE",
+   "mapa": "Pinhole Punt",
+   "duracao": 129,
+   "craque": false,
+   "aliados": [
+    "JESSIE",
+    "MORTIS"
+   ],
+   "rivais": [
+    "EL PRIMO",
+    "OLLIE",
+    "MORTIS"
+   ]
+  },
+  {
+   "hora": "20261231T115535.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 11,
+   "brawler": "COLETTE",
+   "mapa": "Pinhole Punt",
+   "duracao": 150,
+   "craque": false,
+   "aliados": [
+    "CHESTER",
+    "COLT"
+   ],
+   "rivais": [
+    "STU",
+    "POCO",
+    "CHESTER"
+   ]
+  },
   {
    "hora": "20261231T024527.000Z",
    "modo": "heist",
@@ -336,219 +549,9 @@
     "MORTIS",
     "COLT"
    ]
-  },
-  {
-   "hora": "20261230T171947.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -3,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Puck City",
-   "duracao": 150,
-   "craque": false,
-   "aliados": [
-    "PIPER",
-    "POCO"
-   ],
-   "rivais": [
-    "CLANCY",
-    "STARR NOVA",
-    "GRIFF"
-   ]
-  },
-  {
-   "hora": "20261230T171616.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 10,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Puck City",
-   "duracao": 150,
-   "craque": false,
-   "aliados": [
-    "MAX",
-    "CARL"
-   ],
-   "rivais": [
-    "BYRON",
-    "EDGAR",
-    "EMZ"
-   ]
-  },
-  {
-   "hora": "20261230T171234.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -3,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Puck City",
-   "duracao": 130,
-   "craque": false,
-   "aliados": [
-    "BELLE",
-    "PAM"
-   ],
-   "rivais": [
-    "MANDY",
-    "GALE",
-    "BUZZ"
-   ]
-  },
-  {
-   "hora": "20261230T170946.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -3,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Pinball Dreams",
-   "duracao": 58,
-   "craque": false,
-   "aliados": [
-    "ALLI",
-    "KENJI"
-   ],
-   "rivais": [
-    "BULL",
-    "VINCE",
-    "THUNDER FROGS"
-   ]
-  },
-  {
-   "hora": "20261230T164618.000Z",
-   "modo": "knockout",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 20,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Think Ahead",
-   "duracao": 83,
-   "craque": false,
-   "aliados": [
-    "LEON",
-    "GRAY"
-   ],
-   "rivais": [
-    "BO",
-    "MICO",
-    "PIPER"
-   ]
-  },
-  {
-   "hora": "20261230T163755.000Z",
-   "modo": "knockout",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 20,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Think Ahead",
-   "duracao": 125,
-   "craque": false,
-   "aliados": [
-    "PIPER",
-    "NAJIA"
-   ],
-   "rivais": [
-    "NANI",
-    "RICO",
-    "PIPER"
-   ]
-  },
-  {
-   "hora": "20261230T121433.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 20,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Pinball Dreams",
-   "duracao": 58,
-   "craque": false,
-   "aliados": [
-    "CHUCK",
-    "STARR NOVA"
-   ],
-   "rivais": [
-    "SHELLY",
-    "FRANK",
-    "EDGAR"
-   ]
-  },
-  {
-   "hora": "20261230T121259.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 20,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Pinball Dreams",
-   "duracao": 150,
-   "craque": false,
-   "aliados": [
-    "VINCE",
-    "KENJI"
-   ],
-   "rivais": [
-    "THUNDER FROGS",
-    "SQUEAK",
-    "RICO"
-   ]
-  },
-  {
-   "hora": "20261230T115143.000Z",
-   "modo": "knockout",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 20,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Think Ahead",
-   "duracao": 84,
-   "craque": true,
-   "aliados": [
-    "MANDY",
-    "EDGAR"
-   ],
-   "rivais": [
-    "BUZZ",
-    "SIRIUS",
-    "SPIKE"
-   ]
-  },
-  {
-   "hora": "20261230T114950.000Z",
-   "modo": "knockout",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 20,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Think Ahead",
-   "duracao": 114,
-   "craque": true,
-   "aliados": [
-    "BYRON",
-    "MANDY"
-   ],
-   "rivais": [
-    "MANDY",
-    "THUNDER FROGS",
-    "BYRON"
-   ]
   }
  ],
- "atualizado": "2026-12-31T11:52:39Z",
+ "atualizado": "2026-12-31T12:18:35Z",
  "missoes": {
   "dia": "2026-12-31",
   "lista": [
@@ -560,14 +563,14 @@
     "base": 560,
     "origem": "sorteio",
     "posicao_meta": 25,
-    "progresso": 0,
-    "feita": false
+    "progresso": 105,
+    "feita": true
    },
    {
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 0,
+    "progresso": 1,
     "feita": false
    },
    {
@@ -579,6 +582,6 @@
     "feita": false
    }
   ],
-  "sequencia": 1
+  "sequencia": 2
  }
 }

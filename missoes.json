@@ -9,14 +9,14 @@
    "base": 560,
    "origem": "sorteio",
    "posicao_meta": 25,
-   "progresso": 0,
-   "feita": false
+   "progresso": 105,
+   "feita": true
   },
   {
    "id": "variedade",
    "nome": "Vencer com 3 Brawlers diferentes",
    "alvo": 3,
-   "progresso": 0,
+   "progresso": 1,
    "feita": false
   },
   {
@@ -41,5 +41,5 @@
    "ganho": 216
   }
  ],
- "sequencia": 1
+ "sequencia": 2
 }
