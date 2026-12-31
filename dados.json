@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71952,
- "recorde": 71958,
+ "trofeus": 71963,
+ "recorde": 71963,
  "vitorias": {
-  "3v3": 15507,
+  "3v3": 15508,
   "solo": 864,
   "duo": 1549
  },
@@ -18,10 +18,31 @@
   {
    "dia": "2026-12-31",
    "inicio": 71591,
-   "fim": 71952
+   "fim": 71963
   }
  ],
  "batalhas": [
+  {
+   "hora": "20261231T235225.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 11,
+   "brawler": "BIBI",
+   "mapa": "Pinhole Punt",
+   "duracao": 88,
+   "craque": false,
+   "aliados": [
+    "FANG",
+    "GALE"
+   ],
+   "rivais": [
+    "MANDY",
+    "MORTIS",
+    "RICO"
+   ]
+  },
   {
    "hora": "20261231T234915.000Z",
    "modo": "brawlBall",
@@ -525,30 +546,9 @@
     "BERRY",
     "BONNIE"
    ]
-  },
-  {
-   "hora": "20261231T201307.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 10,
-   "brawler": "COLT",
-   "mapa": "Pinhole Punt",
-   "duracao": 109,
-   "craque": false,
-   "aliados": [
-    "EDGAR",
-    "RICO"
-   ],
-   "rivais": [
-    "SURGE",
-    "MORTIS",
-    "STU"
-   ]
   }
  ],
- "atualizado": "2026-12-31T23:49:35Z",
+ "atualizado": "2026-12-31T23:52:49Z",
  "missoes": {
   "dia": "2026-12-31",
   "lista": [
