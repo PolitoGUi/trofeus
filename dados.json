@@ -14,6 +14,11 @@
    "dia": "2026-12-30",
    "inicio": 71229,
    "fim": 71591
+  },
+  {
+   "dia": "2026-12-31",
+   "inicio": 71591,
+   "fim": 71591
   }
  ],
  "batalhas": [
@@ -543,35 +548,35 @@
    ]
   }
  ],
- "atualizado": "2026-12-31T02:48:07Z",
+ "atualizado": "2026-12-31T07:09:23Z",
  "missoes": {
-  "dia": "2026-12-30",
+  "dia": "2026-12-31",
   "lista": [
    {
     "id": "principal",
-    "brawler": "THUNDER FROGS",
-    "nome": "Thunder Frogs",
+    "brawler": "COLETTE",
+    "nome": "Colette",
     "alvo": 100,
-    "base": 592,
-    "origem": "meta",
-    "posicao_meta": 3,
-    "progresso": 216,
-    "feita": true
+    "base": 560,
+    "origem": "sorteio",
+    "posicao_meta": 25,
+    "progresso": 0,
+    "feita": false
    },
    {
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 7,
-    "feita": true
+    "progresso": 0,
+    "feita": false
    },
    {
     "id": "desafio",
-    "modo": "knockout",
-    "nome": "Vencer 3 no Nocaute",
+    "modo": "gemGrab",
+    "nome": "Vencer 3 no Pique-Gema",
     "alvo": 3,
-    "progresso": 12,
-    "feita": true
+    "progresso": 0,
+    "feita": false
    }
   ],
   "sequencia": 1
