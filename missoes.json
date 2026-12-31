@@ -16,7 +16,7 @@
    "id": "variedade",
    "nome": "Vencer com 3 Brawlers diferentes",
    "alvo": 3,
-   "progresso": 3,
+   "progresso": 6,
    "feita": true
   },
   {
@@ -24,7 +24,7 @@
    "modo": "knockout",
    "nome": "Vencer 3 no Nocaute",
    "alvo": 3,
-   "progresso": 8,
+   "progresso": 10,
    "feita": true
   }
  ],

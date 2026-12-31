@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71569,
- "recorde": 71569,
+ "trofeus": 71591,
+ "recorde": 71591,
  "vitorias": {
-  "3v3": 15471,
+  "3v3": 15474,
   "solo": 861,
   "duo": 1549
  },
@@ -13,10 +13,73 @@
   {
    "dia": "2026-12-30",
    "inicio": 71229,
-   "fim": 71569
+   "fim": 71591
   }
  ],
  "batalhas": [
+  {
+   "hora": "20261231T022505.000Z",
+   "modo": "bounty",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "BROCK",
+   "mapa": "Dry Season",
+   "duracao": 120,
+   "craque": false,
+   "aliados": [
+    "BYRON",
+    "MANDY"
+   ],
+   "rivais": [
+    "BELLE",
+    "BROCK",
+    "BEA"
+   ]
+  },
+  {
+   "hora": "20261231T022159.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 11,
+   "brawler": "MICO",
+   "mapa": "Jungle Top",
+   "duracao": 78,
+   "craque": false,
+   "aliados": [
+    "THUNDER FROGS",
+    "PIPER"
+   ],
+   "rivais": [
+    "WENDY",
+    "TICK",
+    "MORTIS"
+   ]
+  },
+  {
+   "hora": "20261231T021918.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 11,
+   "brawler": "NORI",
+   "mapa": "Jungle Top",
+   "duracao": 65,
+   "craque": false,
+   "aliados": [
+    "MEEPLE",
+    "FANG"
+   ],
+   "rivais": [
+    "REY",
+    "RUBY",
+    "STU"
+   ]
+  },
   {
    "hora": "20261230T221113.000Z",
    "modo": "knockout",
@@ -478,72 +541,9 @@
     "DYNAMIKE",
     "BIBI"
    ]
-  },
-  {
-   "hora": "20261230T032422.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 18,
-   "brawler": "COLT",
-   "mapa": "Human Nature",
-   "duracao": 75,
-   "craque": false,
-   "aliados": [
-    "EMZ",
-    "STU"
-   ],
-   "rivais": [
-    "GRIFF",
-    "DYNAMIKE",
-    "RUFFS"
-   ]
-  },
-  {
-   "hora": "20261230T032243.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 17,
-   "brawler": "COLT",
-   "mapa": "Human Nature",
-   "duracao": 136,
-   "craque": false,
-   "aliados": [
-    "EMZ",
-    "STU"
-   ],
-   "rivais": [
-    "MINA",
-    "CLANCY",
-    "NORI"
-   ]
-  },
-  {
-   "hora": "20261230T031946.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 21,
-   "brawler": "COLT",
-   "mapa": "Human Nature",
-   "duracao": 92,
-   "craque": true,
-   "aliados": [
-    "EMZ",
-    "STU"
-   ],
-   "rivais": [
-    "MELODIE",
-    "FANG",
-    "BULL"
-   ]
   }
  ],
- "atualizado": "2026-12-31T02:17:34Z",
+ "atualizado": "2026-12-31T02:25:34Z",
  "missoes": {
   "dia": "2026-12-30",
   "lista": [
@@ -562,7 +562,7 @@
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 3,
+    "progresso": 6,
     "feita": true
    },
    {
@@ -570,7 +570,7 @@
     "modo": "knockout",
     "nome": "Vencer 3 no Nocaute",
     "alvo": 3,
-    "progresso": 8,
+    "progresso": 10,
     "feita": true
    }
   ],
