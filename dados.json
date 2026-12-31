@@ -1,11 +1,11 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71720,
+ "trofeus": 71719,
  "recorde": 71720,
  "vitorias": {
   "3v3": 15487,
-  "solo": 863,
+  "solo": 864,
   "duo": 1549
  },
  "brawlers": 111,
@@ -18,10 +18,76 @@
   {
    "dia": "2026-12-31",
    "inicio": 71591,
-   "fim": 71720
+   "fim": 71719
   }
  ],
  "batalhas": [
+  {
+   "hora": "20261231T132049.000Z",
+   "modo": "soloShowdown",
+   "tipo": "ranked",
+   "resultado": null,
+   "posicao": 1,
+   "trofeus": 15,
+   "brawler": "RUBY",
+   "mapa": "Hot Maze",
+   "duracao": null,
+   "craque": false,
+   "aliados": [],
+   "rivais": [
+    "SPIKE",
+    "EDGAR",
+    "BONNIE",
+    "GRIFF",
+    "MEG",
+    "EDGAR",
+    "8-BIT",
+    "TARA",
+    "SHELLY"
+   ]
+  },
+  {
+   "hora": "20261231T131820.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -8,
+   "brawler": "COLT",
+   "mapa": "Pinhole Punt",
+   "duracao": 84,
+   "craque": false,
+   "aliados": [
+    "EL PRIMO",
+    "MORTIS"
+   ],
+   "rivais": [
+    "POCO",
+    "JACKY",
+    "COLT"
+   ]
+  },
+  {
+   "hora": "20261231T131628.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -8,
+   "brawler": "COLT",
+   "mapa": "Pinhole Punt",
+   "duracao": 48,
+   "craque": false,
+   "aliados": [
+    "EL PRIMO",
+    "EDGAR"
+   ],
+   "rivais": [
+    "KENJI",
+    "BULL",
+    "CHESTER"
+   ]
+  },
   {
    "hora": "20261231T124715.000Z",
    "modo": "soloShowdown",
@@ -489,72 +555,9 @@
     "RUBY",
     "REY"
    ]
-  },
-  {
-   "hora": "20261230T220913.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 10,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Pinball Dreams",
-   "duracao": 47,
-   "craque": false,
-   "aliados": [
-    "DAMIAN",
-    "SIRIUS"
-   ],
-   "rivais": [
-    "DARRYL",
-    "GENE",
-    "ROSA"
-   ]
-  },
-  {
-   "hora": "20261230T220727.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -3,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Pinball Dreams",
-   "duracao": 66,
-   "craque": false,
-   "aliados": [
-    "BIBI",
-    "KAZE"
-   ],
-   "rivais": [
-    "LOU",
-    "NORI",
-    "SURGE"
-   ]
-  },
-  {
-   "hora": "20261230T180629.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 16,
-   "brawler": "SPIKE",
-   "mapa": "Puck City",
-   "duracao": 150,
-   "craque": false,
-   "aliados": [
-    "AMBER",
-    "BIBI"
-   ],
-   "rivais": [
-    "FRANK",
-    "BULL",
-    "LEON"
-   ]
   }
  ],
- "atualizado": "2026-12-31T12:47:49Z",
+ "atualizado": "2026-12-31T13:21:16Z",
  "missoes": {
   "dia": "2026-12-31",
   "lista": [
