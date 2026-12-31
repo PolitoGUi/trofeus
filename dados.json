@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71844,
- "recorde": 71844,
+ "trofeus": 71903,
+ "recorde": 71903,
  "vitorias": {
-  "3v3": 15497,
+  "3v3": 15501,
   "solo": 864,
   "duo": 1549
  },
@@ -18,10 +18,94 @@
   {
    "dia": "2026-12-31",
    "inicio": 71591,
-   "fim": 71844
+   "fim": 71903
   }
  ],
  "batalhas": [
+  {
+   "hora": "20261231T213520.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 15,
+   "brawler": "RUBY",
+   "mapa": "Jungle Top",
+   "duracao": 63,
+   "craque": false,
+   "aliados": [
+    "EDGAR",
+    "BROCK"
+   ],
+   "rivais": [
+    "NAJIA",
+    "COLT",
+    "PIPER"
+   ]
+  },
+  {
+   "hora": "20261231T213341.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 14,
+   "brawler": "RUBY",
+   "mapa": "Pinhole Punt",
+   "duracao": 48,
+   "craque": false,
+   "aliados": [
+    "MEG",
+    "THUNDER FROGS"
+   ],
+   "rivais": [
+    "SHELLY",
+    "SURGE",
+    "EDGAR"
+   ]
+  },
+  {
+   "hora": "20261231T213224.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 18,
+   "brawler": "RUBY",
+   "mapa": "Puck City",
+   "duracao": 126,
+   "craque": true,
+   "aliados": [
+    "PIERCE",
+    "THUNDER FROGS"
+   ],
+   "rivais": [
+    "KENJI",
+    "BIBI",
+    "EMZ"
+   ]
+  },
+  {
+   "hora": "20261231T212954.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 12,
+   "brawler": "RUBY",
+   "mapa": "Puck City",
+   "duracao": 52,
+   "craque": true,
+   "aliados": [
+    "REY",
+    "MELODIE"
+   ],
+   "rivais": [
+    "BARLEY",
+    "CHARLIE",
+    "JESSIE"
+   ]
+  },
   {
    "hora": "20261231T204805.000Z",
    "modo": "brawlBall",
@@ -468,96 +552,9 @@
     "MANDY",
     "EL PRIMO"
    ]
-  },
-  {
-   "hora": "20261231T120635.000Z",
-   "modo": "soloShowdown",
-   "tipo": "ranked",
-   "resultado": null,
-   "posicao": 1,
-   "trofeus": 13,
-   "brawler": "COLETTE",
-   "mapa": "Hot Maze",
-   "duracao": null,
-   "craque": false,
-   "aliados": [],
-   "rivais": [
-    "EDGAR",
-    "MR. P",
-    "PAM",
-    "JESSIE",
-    "OTIS",
-    "NITA",
-    "RICO",
-    "SHELLY",
-    "POCO"
-   ]
-  },
-  {
-   "hora": "20261231T120411.000Z",
-   "modo": "knockout",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -2,
-   "brawler": "COLETTE",
-   "mapa": "Jungle Top",
-   "duracao": 120,
-   "craque": false,
-   "aliados": [
-    "BROCK",
-    "BELLE"
-   ],
-   "rivais": [
-    "LEON",
-    "MANDY",
-    "GUS"
-   ]
-  },
-  {
-   "hora": "20261231T120121.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -2,
-   "brawler": "COLETTE",
-   "mapa": "Pinhole Punt",
-   "duracao": 81,
-   "craque": false,
-   "aliados": [
-    "CLANCY",
-    "MOE"
-   ],
-   "rivais": [
-    "POCO",
-    "LARRY & LAWRIE",
-    "ALLI"
-   ]
-  },
-  {
-   "hora": "20261231T115926.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 13,
-   "brawler": "COLETTE",
-   "mapa": "Pinhole Punt",
-   "duracao": 34,
-   "craque": false,
-   "aliados": [
-    "FRANK",
-    "CLANCY"
-   ],
-   "rivais": [
-    "EL PRIMO",
-    "POCO",
-    "SAM"
-   ]
   }
  ],
- "atualizado": "2026-12-31T20:48:25Z",
+ "atualizado": "2026-12-31T21:35:58Z",
  "missoes": {
   "dia": "2026-12-31",
   "lista": [
