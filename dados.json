@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71719,
- "recorde": 71720,
+ "trofeus": 71740,
+ "recorde": 71740,
  "vitorias": {
-  "3v3": 15487,
+  "3v3": 15489,
   "solo": 864,
   "duo": 1549
  },
@@ -18,10 +18,52 @@
   {
    "dia": "2026-12-31",
    "inicio": 71591,
-   "fim": 71719
+   "fim": 71740
   }
  ],
  "batalhas": [
+  {
+   "hora": "20261231T193755.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 11,
+   "brawler": "REY",
+   "mapa": "Jungle Top",
+   "duracao": 118,
+   "craque": false,
+   "aliados": [
+    "STARR NOVA",
+    "COLETTE"
+   ],
+   "rivais": [
+    "PIPER",
+    "MANDY",
+    "LOU"
+   ]
+  },
+  {
+   "hora": "20261231T193529.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "REY",
+   "mapa": "Jungle Top",
+   "duracao": 45,
+   "craque": true,
+   "aliados": [
+    "COLT",
+    "R-T"
+   ],
+   "rivais": [
+    "CARL",
+    "COSMO",
+    "JESSIE"
+   ]
+  },
   {
    "hora": "20261231T132049.000Z",
    "modo": "soloShowdown",
@@ -513,51 +555,9 @@
     "TICK",
     "MORTIS"
    ]
-  },
-  {
-   "hora": "20261231T021918.000Z",
-   "modo": "knockout",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 11,
-   "brawler": "NORI",
-   "mapa": "Jungle Top",
-   "duracao": 65,
-   "craque": false,
-   "aliados": [
-    "MEEPLE",
-    "FANG"
-   ],
-   "rivais": [
-    "REY",
-    "RUBY",
-    "STU"
-   ]
-  },
-  {
-   "hora": "20261230T221113.000Z",
-   "modo": "knockout",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 11,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Think Ahead",
-   "duracao": 61,
-   "craque": true,
-   "aliados": [
-    "RUFFS",
-    "GRAY"
-   ],
-   "rivais": [
-    "LEON",
-    "RUBY",
-    "REY"
-   ]
   }
  ],
- "atualizado": "2026-12-31T15:39:11Z",
+ "atualizado": "2026-12-31T19:38:17Z",
  "missoes": {
   "dia": "2026-12-31",
   "lista": [
@@ -576,8 +576,8 @@
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 2,
-    "feita": false
+    "progresso": 3,
+    "feita": true
    },
    {
     "id": "desafio",
