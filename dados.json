@@ -1,7 +1,7 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72223,
+ "trofeus": 72215,
  "recorde": 72223,
  "vitorias": {
   "3v3": 15540,
@@ -23,10 +23,31 @@
   {
    "dia": "2027-01-01",
    "inicio": 72025,
-   "fim": 72223
+   "fim": 72215
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T212324.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -8,
+   "brawler": "COLT",
+   "mapa": "Bustling Business",
+   "duracao": 99,
+   "craque": true,
+   "aliados": [
+    "MORTIS",
+    "RICO"
+   ],
+   "rivais": [
+    "CHESTER",
+    "SPIKE",
+    "FRANK"
+   ]
+  },
   {
    "hora": "20270101T210838.000Z",
    "modo": "brawlBall",
@@ -520,28 +541,9 @@
     "KENJI",
     "STARR NOVA"
    ]
-  },
-  {
-   "hora": "20270101T132803.000Z",
-   "modo": "lastStand",
-   "tipo": null,
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "RUBY",
-   "mapa": "VOID MASTER FINX",
-   "duracao": null,
-   "craque": false,
-   "aliados": [],
-   "rivais": [
-    "RICO",
-    "CROW",
-    "PENNY",
-    "ALLI"
-   ]
   }
  ],
- "atualizado": "2027-01-01T21:09:06Z",
+ "atualizado": "2027-01-01T21:23:43Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
