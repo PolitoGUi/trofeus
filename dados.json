@@ -4,7 +4,7 @@
  "trofeus": 72113,
  "recorde": 72115,
  "vitorias": {
-  "3v3": 15527,
+  "3v3": 15528,
   "solo": 864,
   "duo": 1549
  },
@@ -27,6 +27,25 @@
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T145608.000Z",
+   "modo": "lastStand",
+   "tipo": null,
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "PIERCE",
+   "mapa": "VOID MASTER FINX",
+   "duracao": null,
+   "craque": false,
+   "aliados": [],
+   "rivais": [
+    "GLOWY",
+    "RUBY",
+    "CROW",
+    "SPIKE"
+   ]
+  },
   {
    "hora": "20270101T135141.000Z",
    "modo": "lastStand",
@@ -518,30 +537,9 @@
     "BYRON",
     "EMZ"
    ]
-  },
-  {
-   "hora": "20270101T005258.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 11,
-   "brawler": "CHESTER",
-   "mapa": "Pinhole Punt",
-   "duracao": 104,
-   "craque": false,
-   "aliados": [
-    "EL PRIMO",
-    "GUS"
-   ],
-   "rivais": [
-    "EMZ",
-    "TRUNK",
-    "MANDY"
-   ]
   }
  ],
- "atualizado": "2027-01-01T13:52:51Z",
+ "atualizado": "2027-01-01T14:56:37Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
@@ -560,7 +558,7 @@
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 3,
+    "progresso": 4,
     "feita": true
    },
    {
