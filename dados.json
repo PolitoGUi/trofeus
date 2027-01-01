@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72134,
- "recorde": 72134,
+ "trofeus": 72164,
+ "recorde": 72173,
  "vitorias": {
-  "3v3": 15530,
+  "3v3": 15533,
   "solo": 864,
   "duo": 1549
  },
@@ -23,10 +23,115 @@
   {
    "dia": "2027-01-01",
    "inicio": 72025,
-   "fim": 72134
+   "fim": 72164
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T162821.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "BIBI",
+   "mapa": "Bustling Business",
+   "duracao": 83,
+   "craque": false,
+   "aliados": [
+    "CROW",
+    "TICK"
+   ],
+   "rivais": [
+    "COLT",
+    "CARL",
+    "BIBI"
+   ]
+  },
+  {
+   "hora": "20270101T162604.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -9,
+   "brawler": "BIBI",
+   "mapa": "Bustling Business",
+   "duracao": 181,
+   "craque": false,
+   "aliados": [
+    "FRANK",
+    "GUS"
+   ],
+   "rivais": [
+    "MORTIS",
+    "CARL",
+    "LOU"
+   ]
+  },
+  {
+   "hora": "20270101T162237.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 14,
+   "brawler": "BIBI",
+   "mapa": "Bustling Business",
+   "duracao": 68,
+   "craque": false,
+   "aliados": [
+    "TICK",
+    "MORTIS"
+   ],
+   "rivais": [
+    "KIT",
+    "RICO",
+    "MANDY"
+   ]
+  },
+  {
+   "hora": "20270101T162104.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 13,
+   "brawler": "BIBI",
+   "mapa": "Bustling Business",
+   "duracao": 104,
+   "craque": false,
+   "aliados": [
+    "TICK",
+    "RICO"
+   ],
+   "rivais": [
+    "LUMI",
+    "MELODIE",
+    "BULL"
+   ]
+  },
+  {
+   "hora": "20270101T161847.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 12,
+   "brawler": "BIBI",
+   "mapa": "Bustling Business",
+   "duracao": 70,
+   "craque": false,
+   "aliados": [
+    "COLT",
+    "POCO"
+   ],
+   "rivais": [
+    "MELODIE",
+    "GALE",
+    "WILLOW"
+   ]
+  },
   {
    "hora": "20270101T152155.000Z",
    "modo": "brawlBall",
@@ -432,114 +537,9 @@
     "FANG",
     "EMZ"
    ]
-  },
-  {
-   "hora": "20270101T011002.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 13,
-   "brawler": "AMBER",
-   "mapa": "Pinhole Punt",
-   "duracao": 79,
-   "craque": true,
-   "aliados": [
-    "VINCE",
-    "EDGAR"
-   ],
-   "rivais": [
-    "MORTIS",
-    "SURGE",
-    "EMZ"
-   ]
-  },
-  {
-   "hora": "20270101T010739.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 12,
-   "brawler": "AMBER",
-   "mapa": "Pinhole Punt",
-   "duracao": 168,
-   "craque": false,
-   "aliados": [
-    "CLANCY",
-    "VINCE"
-   ],
-   "rivais": [
-    "PIPER",
-    "SQUEAK",
-    "BYRON"
-   ]
-  },
-  {
-   "hora": "20270101T010426.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 11,
-   "brawler": "AMBER",
-   "mapa": "Pinhole Punt",
-   "duracao": 61,
-   "craque": false,
-   "aliados": [
-    "VINCE",
-    "CLANCY"
-   ],
-   "rivais": [
-    "BYRON",
-    "MANDY",
-    "CLANCY"
-   ]
-  },
-  {
-   "hora": "20270101T010259.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 10,
-   "brawler": "AMBER",
-   "mapa": "Pinhole Punt",
-   "duracao": 57,
-   "craque": false,
-   "aliados": [
-    "HANK",
-    "VINCE"
-   ],
-   "rivais": [
-    "RICO",
-    "EL PRIMO",
-    "EDGAR"
-   ]
-  },
-  {
-   "hora": "20270101T010137.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -4,
-   "brawler": "AMBER",
-   "mapa": "Pinhole Punt",
-   "duracao": 36,
-   "craque": false,
-   "aliados": [
-    "VINCE",
-    "EL PRIMO"
-   ],
-   "rivais": [
-    "FRANK",
-    "MORTIS",
-    "TARA"
-   ]
   }
  ],
- "atualizado": "2027-01-01T15:22:18Z",
+ "atualizado": "2027-01-01T16:28:33Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
@@ -558,7 +558,7 @@
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 4,
+    "progresso": 5,
     "feita": true
    },
    {
