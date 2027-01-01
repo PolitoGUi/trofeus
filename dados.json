@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72217,
- "recorde": 72225,
+ "trofeus": 72229,
+ "recorde": 72229,
  "vitorias": {
-  "3v3": 15541,
+  "3v3": 15542,
   "solo": 864,
   "duo": 1549
  },
@@ -23,10 +23,31 @@
   {
    "dia": "2027-01-01",
    "inicio": 72025,
-   "fim": 72217
+   "fim": 72229
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T232027.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 12,
+   "brawler": "NORI",
+   "mapa": "Opening Move",
+   "duracao": 105,
+   "craque": true,
+   "aliados": [
+    "MANDY",
+    "FRANK"
+   ],
+   "rivais": [
+    "OTIS",
+    "BYRON",
+    "RICO"
+   ]
+  },
   {
    "hora": "20270101T213112.000Z",
    "modo": "brawlBall",
@@ -526,28 +547,9 @@
     "GLOWY",
     "SQUEAK"
    ]
-  },
-  {
-   "hora": "20270101T134902.000Z",
-   "modo": "lastStand",
-   "tipo": null,
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "COLT",
-   "mapa": "VOID MASTER FINX",
-   "duracao": null,
-   "craque": false,
-   "aliados": [],
-   "rivais": [
-    "CROW",
-    "STARR NOVA",
-    "COLT",
-    "8-BIT"
-   ]
   }
  ],
- "atualizado": "2027-01-01T21:37:28Z",
+ "atualizado": "2027-01-01T23:20:47Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
@@ -566,7 +568,7 @@
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 6,
+    "progresso": 7,
     "feita": true
    },
    {
