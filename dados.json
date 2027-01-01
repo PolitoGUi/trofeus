@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72025,
- "recorde": 72025,
+ "trofeus": 72039,
+ "recorde": 72039,
  "vitorias": {
-  "3v3": 15515,
+  "3v3": 15516,
   "solo": 864,
   "duo": 1549
  },
@@ -23,10 +23,31 @@
   {
    "dia": "2027-01-01",
    "inicio": 72025,
-   "fim": 72025
+   "fim": 72039
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T115318.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 14,
+   "brawler": "CHARLIE",
+   "mapa": "Puck City",
+   "duracao": 150,
+   "craque": false,
+   "aliados": [
+    "GRIFF",
+    "BULL"
+   ],
+   "rivais": [
+    "EL PRIMO",
+    "FANG",
+    "EMZ"
+   ]
+  },
   {
    "hora": "20270101T011002.000Z",
    "modo": "brawlBall",
@@ -530,30 +551,9 @@
     "KENJI",
     "JESSIE"
    ]
-  },
-  {
-   "hora": "20261231T213520.000Z",
-   "modo": "knockout",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 15,
-   "brawler": "RUBY",
-   "mapa": "Jungle Top",
-   "duracao": 63,
-   "craque": false,
-   "aliados": [
-    "EDGAR",
-    "BROCK"
-   ],
-   "rivais": [
-    "NAJIA",
-    "COLT",
-    "PIPER"
-   ]
   }
  ],
- "atualizado": "2027-01-01T11:49:56Z",
+ "atualizado": "2027-01-01T11:54:05Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
@@ -565,14 +565,14 @@
     "base": 307,
     "origem": "meta",
     "posicao_meta": 10,
-    "progresso": 0,
+    "progresso": 14,
     "feita": false
    },
    {
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 0,
+    "progresso": 1,
     "feita": false
    },
    {
