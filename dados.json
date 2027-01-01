@@ -19,6 +19,11 @@
    "dia": "2026-12-31",
    "inicio": 71591,
    "fim": 72025
+  },
+  {
+   "dia": "2027-01-01",
+   "inicio": 72025,
+   "fim": 72025
   }
  ],
  "batalhas": [
@@ -548,27 +553,27 @@
    ]
   }
  ],
- "atualizado": "2027-01-01T02:35:43Z",
+ "atualizado": "2027-01-01T06:14:09Z",
  "missoes": {
-  "dia": "2026-12-31",
+  "dia": "2027-01-01",
   "lista": [
    {
     "id": "principal",
-    "brawler": "COLETTE",
-    "nome": "Colette",
+    "brawler": "CHARLIE",
+    "nome": "Charlie",
     "alvo": 100,
-    "base": 560,
-    "origem": "sorteio",
-    "posicao_meta": 25,
-    "progresso": 105,
-    "feita": true
+    "base": 307,
+    "origem": "meta",
+    "posicao_meta": 10,
+    "progresso": 0,
+    "feita": false
    },
    {
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 8,
-    "feita": true
+    "progresso": 0,
+    "feita": false
    },
    {
     "id": "desafio",

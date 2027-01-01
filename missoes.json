@@ -1,23 +1,23 @@
 {
- "dia": "2026-12-31",
+ "dia": "2027-01-01",
  "lista": [
   {
    "id": "principal",
-   "brawler": "COLETTE",
-   "nome": "Colette",
+   "brawler": "CHARLIE",
+   "nome": "Charlie",
    "alvo": 100,
-   "base": 560,
-   "origem": "sorteio",
-   "posicao_meta": 25,
-   "progresso": 105,
-   "feita": true
+   "base": 307,
+   "origem": "meta",
+   "posicao_meta": 10,
+   "progresso": 0,
+   "feita": false
   },
   {
    "id": "variedade",
    "nome": "Vencer com 3 Brawlers diferentes",
    "alvo": 3,
-   "progresso": 8,
-   "feita": true
+   "progresso": 0,
+   "feita": false
   },
   {
    "id": "desafio",
@@ -39,6 +39,15 @@
    "brawler": "THUNDER FROGS",
    "alvo": 100,
    "ganho": 216
+  },
+  {
+   "dia": "2026-12-31",
+   "jogou": true,
+   "principal": true,
+   "feitas": 2,
+   "brawler": "COLETTE",
+   "alvo": 100,
+   "ganho": 105
   }
  ],
  "sequencia": 2
