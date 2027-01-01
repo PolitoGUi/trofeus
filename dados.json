@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71959,
- "recorde": 71963,
+ "trofeus": 71983,
+ "recorde": 71986,
  "vitorias": {
-  "3v3": 15508,
+  "3v3": 15511,
   "solo": 864,
   "duo": 1549
  },
@@ -18,10 +18,115 @@
   {
    "dia": "2026-12-31",
    "inicio": 71591,
-   "fim": 71959
+   "fim": 71983
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T005927.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -3,
+   "brawler": "PENNY",
+   "mapa": "Pinhole Punt",
+   "duracao": 150,
+   "craque": false,
+   "aliados": [
+    "COLT",
+    "VINCE"
+   ],
+   "rivais": [
+    "SURGE",
+    "STU",
+    "BIBI"
+   ]
+  },
+  {
+   "hora": "20270101T005635.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "PENNY",
+   "mapa": "Pinhole Punt",
+   "duracao": 37,
+   "craque": false,
+   "aliados": [
+    "COLT",
+    "VINCE"
+   ],
+   "rivais": [
+    "TRUNK",
+    "POCO",
+    "FRANK"
+   ]
+  },
+  {
+   "hora": "20270101T005505.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -4,
+   "brawler": "CHESTER",
+   "mapa": "Pinhole Punt",
+   "duracao": 100,
+   "craque": false,
+   "aliados": [
+    "GUS",
+    "COLETTE"
+   ],
+   "rivais": [
+    "SURGE",
+    "BYRON",
+    "EMZ"
+   ]
+  },
+  {
+   "hora": "20270101T005258.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 11,
+   "brawler": "CHESTER",
+   "mapa": "Pinhole Punt",
+   "duracao": 104,
+   "craque": false,
+   "aliados": [
+    "EL PRIMO",
+    "GUS"
+   ],
+   "rivais": [
+    "EMZ",
+    "TRUNK",
+    "MANDY"
+   ]
+  },
+  {
+   "hora": "20270101T005048.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "CHESTER",
+   "mapa": "Pinhole Punt",
+   "duracao": 37,
+   "craque": false,
+   "aliados": [
+    "EL PRIMO",
+    "GUS"
+   ],
+   "rivais": [
+    "BIBI",
+    "8-BIT",
+    "EDGAR"
+   ]
+  },
   {
    "hora": "20270101T004929.000Z",
    "modo": "knockout",
@@ -441,114 +546,9 @@
     "ROSA",
     "GRIFF"
    ]
-  },
-  {
-   "hora": "20261231T204339.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -1,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 152,
-   "craque": true,
-   "aliados": [
-    "GLOWY",
-    "RICO"
-   ],
-   "rivais": [
-    "EMZ",
-    "BROCK",
-    "EVE"
-   ]
-  },
-  {
-   "hora": "20261231T203248.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -1,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 111,
-   "craque": true,
-   "aliados": [
-    "EL PRIMO",
-    "LILY"
-   ],
-   "rivais": [
-    "JESSIE",
-    "BIBI",
-    "CROW"
-   ]
-  },
-  {
-   "hora": "20261231T202602.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 17,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 146,
-   "craque": true,
-   "aliados": [
-    "BELLE",
-    "SHELLY"
-   ],
-   "rivais": [
-    "PEARL",
-    "TICK",
-    "DARRYL"
-   ]
-  },
-  {
-   "hora": "20261231T202305.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 16,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 63,
-   "craque": false,
-   "aliados": [
-    "BIBI",
-    "LEON"
-   ],
-   "rivais": [
-    "BERRY",
-    "FANG",
-    "COLT"
-   ]
-  },
-  {
-   "hora": "20261231T202105.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 15,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 93,
-   "craque": true,
-   "aliados": [
-    "REY",
-    "GENE"
-   ],
-   "rivais": [
-    "EVE",
-    "TICK",
-    "TARA"
-   ]
   }
  ],
- "atualizado": "2027-01-01T00:50:05Z",
+ "atualizado": "2027-01-01T01:00:01Z",
  "missoes": {
   "dia": "2026-12-31",
   "lista": [
@@ -567,7 +567,7 @@
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 5,
+    "progresso": 7,
     "feita": true
    },
    {
