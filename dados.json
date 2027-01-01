@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72113,
- "recorde": 72115,
+ "trofeus": 72134,
+ "recorde": 72134,
  "vitorias": {
-  "3v3": 15528,
+  "3v3": 15530,
   "solo": 864,
   "duo": 1549
  },
@@ -23,10 +23,73 @@
   {
    "dia": "2027-01-01",
    "inicio": 72025,
-   "fim": 72113
+   "fim": 72134
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T152155.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 11,
+   "brawler": "RUBY",
+   "mapa": "Puck City",
+   "duracao": 67,
+   "craque": true,
+   "aliados": [
+    "ROSA",
+    "8-BIT"
+   ],
+   "rivais": [
+    "BOLT",
+    "BYRON",
+    "EL PRIMO"
+   ]
+  },
+  {
+   "hora": "20270101T152019.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "RUBY",
+   "mapa": "Puck City",
+   "duracao": 60,
+   "craque": false,
+   "aliados": [
+    "BULL",
+    "RICO"
+   ],
+   "rivais": [
+    "GALE",
+    "CROW",
+    "BIBI"
+   ]
+  },
+  {
+   "hora": "20270101T151842.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "RUBY",
+   "mapa": "Puck City",
+   "duracao": 180,
+   "craque": true,
+   "aliados": [
+    "COLT",
+    "BYRON"
+   ],
+   "rivais": [
+    "PENNY",
+    "NANI",
+    "FRANK"
+   ]
+  },
   {
    "hora": "20270101T145608.000Z",
    "modo": "lastStand",
@@ -474,72 +537,9 @@
     "MORTIS",
     "TARA"
    ]
-  },
-  {
-   "hora": "20270101T005927.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -3,
-   "brawler": "PENNY",
-   "mapa": "Pinhole Punt",
-   "duracao": 150,
-   "craque": false,
-   "aliados": [
-    "COLT",
-    "VINCE"
-   ],
-   "rivais": [
-    "SURGE",
-    "STU",
-    "BIBI"
-   ]
-  },
-  {
-   "hora": "20270101T005635.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 10,
-   "brawler": "PENNY",
-   "mapa": "Pinhole Punt",
-   "duracao": 37,
-   "craque": false,
-   "aliados": [
-    "COLT",
-    "VINCE"
-   ],
-   "rivais": [
-    "TRUNK",
-    "POCO",
-    "FRANK"
-   ]
-  },
-  {
-   "hora": "20270101T005505.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -4,
-   "brawler": "CHESTER",
-   "mapa": "Pinhole Punt",
-   "duracao": 100,
-   "craque": false,
-   "aliados": [
-    "GUS",
-    "COLETTE"
-   ],
-   "rivais": [
-    "SURGE",
-    "BYRON",
-    "EMZ"
-   ]
   }
  ],
- "atualizado": "2027-01-01T14:56:37Z",
+ "atualizado": "2027-01-01T15:22:18Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
