@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72165,
- "recorde": 72174,
+ "trofeus": 72175,
+ "recorde": 72175,
  "vitorias": {
-  "3v3": 15534,
+  "3v3": 15535,
   "solo": 864,
   "duo": 1549
  },
@@ -23,10 +23,31 @@
   {
    "dia": "2027-01-01",
    "inicio": 72025,
-   "fim": 72165
+   "fim": 72175
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T164701.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "BIBI",
+   "mapa": "Bustling Business",
+   "duracao": 81,
+   "craque": false,
+   "aliados": [
+    "STU",
+    "BONNIE"
+   ],
+   "rivais": [
+    "EDGAR",
+    "FRANK",
+    "MORTIS"
+   ]
+  },
   {
    "hora": "20270101T163437.000Z",
    "modo": "brawlBall",
@@ -516,30 +537,9 @@
     "EMZ",
     "GRIFF"
    ]
-  },
-  {
-   "hora": "20270101T123511.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 10,
-   "brawler": "CHARLIE",
-   "mapa": "Bustling Business",
-   "duracao": 33,
-   "craque": true,
-   "aliados": [
-    "PENNY",
-    "LOLA"
-   ],
-   "rivais": [
-    "R-T",
-    "ROSA",
-    "8-BIT"
-   ]
   }
  ],
- "atualizado": "2027-01-01T16:34:58Z",
+ "atualizado": "2027-01-01T16:47:37Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
