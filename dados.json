@@ -1,7 +1,7 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 71963,
+ "trofeus": 71959,
  "recorde": 71963,
  "vitorias": {
   "3v3": 15508,
@@ -18,10 +18,52 @@
   {
    "dia": "2026-12-31",
    "inicio": 71591,
-   "fim": 71963
+   "fim": 71959
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T004929.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "MANDY",
+   "mapa": "Jungle Top",
+   "duracao": 59,
+   "craque": false,
+   "aliados": [
+    "WILLOW",
+    "ANGELO"
+   ],
+   "rivais": [
+    "STU",
+    "SPIKE",
+    "PIPER"
+   ]
+  },
+  {
+   "hora": "20270101T004751.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -4,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Pinhole Punt",
+   "duracao": 92,
+   "craque": false,
+   "aliados": [
+    "VINCE",
+    "BOLT"
+   ],
+   "rivais": [
+    "MINA",
+    "THUNDER FROGS",
+    "MORTIS"
+   ]
+  },
   {
    "hora": "20261231T235225.000Z",
    "modo": "brawlBall",
@@ -504,51 +546,9 @@
     "TICK",
     "TARA"
    ]
-  },
-  {
-   "hora": "20261231T201905.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 14,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 150,
-   "craque": true,
-   "aliados": [
-    "MR. P",
-    "OLLIE"
-   ],
-   "rivais": [
-    "PEARL",
-    "POCO",
-    "CARL"
-   ]
-  },
-  {
-   "hora": "20261231T201601.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 13,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 98,
-   "craque": true,
-   "aliados": [
-    "THUNDER FROGS",
-    "FRANK"
-   ],
-   "rivais": [
-    "OLLIE",
-    "BERRY",
-    "BONNIE"
-   ]
   }
  ],
- "atualizado": "2026-12-31T23:52:49Z",
+ "atualizado": "2027-01-01T00:50:05Z",
  "missoes": {
   "dia": "2026-12-31",
   "lista": [
