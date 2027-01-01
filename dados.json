@@ -28,6 +28,27 @@
  ],
  "batalhas": [
   {
+   "hora": "20270101T172738.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "BIBI",
+   "mapa": "Bustling Business",
+   "duracao": 99,
+   "craque": false,
+   "aliados": [
+    "COLT",
+    "MANDY"
+   ],
+   "rivais": [
+    "POCO",
+    "GRIFF",
+    "BO"
+   ]
+  },
+  {
    "hora": "20270101T164701.000Z",
    "modo": "brawlBall",
    "tipo": "ranked",
@@ -516,30 +537,9 @@
     "FRANK",
     "COLETTE"
    ]
-  },
-  {
-   "hora": "20270101T123800.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 11,
-   "brawler": "CHARLIE",
-   "mapa": "Bustling Business",
-   "duracao": 124,
-   "craque": false,
-   "aliados": [
-    "SPIKE",
-    "DRACO"
-   ],
-   "rivais": [
-    "MAX",
-    "EMZ",
-    "GRIFF"
-   ]
   }
  ],
- "atualizado": "2027-01-01T16:47:37Z",
+ "atualizado": "2027-01-01T17:28:24Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
