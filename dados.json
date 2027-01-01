@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72164,
- "recorde": 72173,
+ "trofeus": 72165,
+ "recorde": 72174,
  "vitorias": {
-  "3v3": 15533,
+  "3v3": 15534,
   "solo": 864,
   "duo": 1549
  },
@@ -23,10 +23,52 @@
   {
    "dia": "2027-01-01",
    "inicio": 72025,
-   "fim": 72164
+   "fim": 72165
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T163437.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -9,
+   "brawler": "BIBI",
+   "mapa": "Bustling Business",
+   "duracao": 103,
+   "craque": false,
+   "aliados": [
+    "DYNAMIKE",
+    "CORDELIUS"
+   ],
+   "rivais": [
+    "BROCK",
+    "SURGE",
+    "GRIFF"
+   ]
+  },
+  {
+   "hora": "20270101T163228.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "BIBI",
+   "mapa": "Bustling Business",
+   "duracao": 42,
+   "craque": true,
+   "aliados": [
+    "CORDELIUS",
+    "DYNAMIKE"
+   ],
+   "rivais": [
+    "FRANK",
+    "SURGE",
+    "GRIFF"
+   ]
+  },
   {
    "hora": "20270101T162821.000Z",
    "modo": "brawlBall",
@@ -495,51 +537,9 @@
     "ROSA",
     "8-BIT"
    ]
-  },
-  {
-   "hora": "20270101T123400.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -2,
-   "brawler": "CHARLIE",
-   "mapa": "Bustling Business",
-   "duracao": 144,
-   "craque": false,
-   "aliados": [
-    "NORI",
-    "DYNAMIKE"
-   ],
-   "rivais": [
-    "SQUEAK",
-    "8-BIT",
-    "STU"
-   ]
-  },
-  {
-   "hora": "20270101T115318.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 14,
-   "brawler": "CHARLIE",
-   "mapa": "Puck City",
-   "duracao": 150,
-   "craque": false,
-   "aliados": [
-    "GRIFF",
-    "BULL"
-   ],
-   "rivais": [
-    "EL PRIMO",
-    "FANG",
-    "EMZ"
-   ]
   }
  ],
- "atualizado": "2027-01-01T16:28:33Z",
+ "atualizado": "2027-01-01T16:34:58Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
