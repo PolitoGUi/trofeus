@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72107,
- "recorde": 72107,
+ "trofeus": 72113,
+ "recorde": 72115,
  "vitorias": {
-  "3v3": 15521,
+  "3v3": 15526,
   "solo": 864,
   "duo": 1549
  },
@@ -23,10 +23,149 @@
   {
    "dia": "2027-01-01",
    "inicio": 72025,
-   "fim": 72107
+   "fim": 72113
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T133147.000Z",
+   "modo": "lastStand",
+   "tipo": null,
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "RUBY",
+   "mapa": "VOID MASTER FINX",
+   "duracao": null,
+   "craque": false,
+   "aliados": [],
+   "rivais": [
+    "8-BIT",
+    "NANI",
+    "RUBY",
+    "GLOWY"
+   ]
+  },
+  {
+   "hora": "20270101T133004.000Z",
+   "modo": "lastStand",
+   "tipo": null,
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "RUBY",
+   "mapa": "VOID MASTER FINX",
+   "duracao": null,
+   "craque": false,
+   "aliados": [],
+   "rivais": [
+    "SPIKE",
+    "MAX",
+    "KENJI",
+    "STARR NOVA"
+   ]
+  },
+  {
+   "hora": "20270101T132803.000Z",
+   "modo": "lastStand",
+   "tipo": null,
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "RUBY",
+   "mapa": "VOID MASTER FINX",
+   "duracao": null,
+   "craque": false,
+   "aliados": [],
+   "rivais": [
+    "RICO",
+    "CROW",
+    "PENNY",
+    "ALLI"
+   ]
+  },
+  {
+   "hora": "20270101T132610.000Z",
+   "modo": "lastStand",
+   "tipo": null,
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "RUBY",
+   "mapa": "VOID MASTER FINX",
+   "duracao": null,
+   "craque": false,
+   "aliados": [],
+   "rivais": [
+    "TRUNK",
+    "MINA",
+    "MINA",
+    "BROCK"
+   ]
+  },
+  {
+   "hora": "20270101T132437.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -2,
+   "brawler": "CHARLIE",
+   "mapa": "Bustling Business",
+   "duracao": 93,
+   "craque": false,
+   "aliados": [
+    "COLETTE",
+    "MORTIS"
+   ],
+   "rivais": [
+    "STU",
+    "POCO",
+    "LEON"
+   ]
+  },
+  {
+   "hora": "20270101T132231.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "CHARLIE",
+   "mapa": "Bustling Business",
+   "duracao": 50,
+   "craque": true,
+   "aliados": [
+    "MEEPLE",
+    "LEON"
+   ],
+   "rivais": [
+    "LILY",
+    "POCO",
+    "BONNIE"
+   ]
+  },
+  {
+   "hora": "20270101T132108.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -2,
+   "brawler": "CHARLIE",
+   "mapa": "Bustling Business",
+   "duracao": 93,
+   "craque": false,
+   "aliados": [
+    "EDGAR",
+    "OTIS"
+   ],
+   "rivais": [
+    "DYNAMIKE",
+    "WILLOW",
+    "MANDY"
+   ]
+  },
   {
    "hora": "20270101T124433.000Z",
    "modo": "brawlBall",
@@ -404,156 +543,9 @@
     "SPIKE",
     "PIPER"
    ]
-  },
-  {
-   "hora": "20270101T004751.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -4,
-   "brawler": "THUNDER FROGS",
-   "mapa": "Pinhole Punt",
-   "duracao": 92,
-   "craque": false,
-   "aliados": [
-    "VINCE",
-    "BOLT"
-   ],
-   "rivais": [
-    "MINA",
-    "THUNDER FROGS",
-    "MORTIS"
-   ]
-  },
-  {
-   "hora": "20261231T235225.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 11,
-   "brawler": "BIBI",
-   "mapa": "Pinhole Punt",
-   "duracao": 88,
-   "craque": false,
-   "aliados": [
-    "FANG",
-    "GALE"
-   ],
-   "rivais": [
-    "MANDY",
-    "MORTIS",
-    "RICO"
-   ]
-  },
-  {
-   "hora": "20261231T234915.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 10,
-   "brawler": "BIBI",
-   "mapa": "Pinhole Punt",
-   "duracao": 38,
-   "craque": false,
-   "aliados": [
-    "LEON",
-    "FANG"
-   ],
-   "rivais": [
-    "BULL",
-    "EL PRIMO",
-    "RICO"
-   ]
-  },
-  {
-   "hora": "20261231T234747.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -8,
-   "brawler": "COLT",
-   "mapa": "Pinhole Punt",
-   "duracao": 128,
-   "craque": false,
-   "aliados": [
-    "BUSTER",
-    "GRIFF"
-   ],
-   "rivais": [
-    "FANG",
-    "DYNAMIKE",
-    "SURGE"
-   ]
-  },
-  {
-   "hora": "20261231T233223.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -8,
-   "brawler": "COLT",
-   "mapa": "Pinhole Punt",
-   "duracao": 50,
-   "craque": true,
-   "aliados": [
-    "EDGAR",
-    "KAZE"
-   ],
-   "rivais": [
-    "EL PRIMO",
-    "BIBI",
-    "DARRYL"
-   ]
-  },
-  {
-   "hora": "20261231T233103.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 11,
-   "brawler": "COLT",
-   "mapa": "Pinhole Punt",
-   "duracao": 44,
-   "craque": false,
-   "aliados": [
-    "EDGAR",
-    "BO"
-   ],
-   "rivais": [
-    "COLT",
-    "EMZ",
-    "MORTIS"
-   ]
-  },
-  {
-   "hora": "20261231T232624.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -1,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 32,
-   "craque": false,
-   "aliados": [
-    "MANDY",
-    "FANG"
-   ],
-   "rivais": [
-    "BULL",
-    "MANDY",
-    "GRIFF"
-   ]
   }
  ],
- "atualizado": "2027-01-01T12:45:20Z",
+ "atualizado": "2027-01-01T13:32:12Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
@@ -565,14 +557,14 @@
     "base": 307,
     "origem": "meta",
     "posicao_meta": 10,
-    "progresso": 82,
+    "progresso": 88,
     "feita": false
    },
    {
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 1,
+    "progresso": 2,
     "feita": false
    },
    {
