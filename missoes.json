@@ -9,8 +9,8 @@
    "base": 307,
    "origem": "meta",
    "posicao_meta": 10,
-   "progresso": 88,
-   "feita": false
+   "progresso": 109,
+   "feita": true
   },
   {
    "id": "variedade",
@@ -50,5 +50,5 @@
    "ganho": 105
   }
  ],
- "sequencia": 2
+ "sequencia": 3
 }

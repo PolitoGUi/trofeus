@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72202,
- "recorde": 72202,
+ "trofeus": 72223,
+ "recorde": 72223,
  "vitorias": {
-  "3v3": 15538,
+  "3v3": 15540,
   "solo": 864,
   "duo": 1549
  },
@@ -23,10 +23,52 @@
   {
    "dia": "2027-01-01",
    "inicio": 72025,
-   "fim": 72202
+   "fim": 72223
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T210838.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 11,
+   "brawler": "CHARLIE",
+   "mapa": "Bustling Business",
+   "duracao": 88,
+   "craque": false,
+   "aliados": [
+    "BIBI",
+    "GRIFF"
+   ],
+   "rivais": [
+    "SHELLY",
+    "BROCK",
+    "PIERCE"
+   ]
+  },
+  {
+   "hora": "20270101T210646.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "CHARLIE",
+   "mapa": "Bustling Business",
+   "duracao": 28,
+   "craque": true,
+   "aliados": [
+    "RICO",
+    "BULL"
+   ],
+   "rivais": [
+    "EL PRIMO",
+    "BELLE",
+    "LOLA"
+   ]
+  },
   {
    "hora": "20270101T183208.000Z",
    "modo": "knockout",
@@ -497,49 +539,9 @@
     "PENNY",
     "ALLI"
    ]
-  },
-  {
-   "hora": "20270101T132610.000Z",
-   "modo": "lastStand",
-   "tipo": null,
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "RUBY",
-   "mapa": "VOID MASTER FINX",
-   "duracao": null,
-   "craque": false,
-   "aliados": [],
-   "rivais": [
-    "TRUNK",
-    "MINA",
-    "MINA",
-    "BROCK"
-   ]
-  },
-  {
-   "hora": "20270101T132437.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -2,
-   "brawler": "CHARLIE",
-   "mapa": "Bustling Business",
-   "duracao": 93,
-   "craque": false,
-   "aliados": [
-    "COLETTE",
-    "MORTIS"
-   ],
-   "rivais": [
-    "STU",
-    "POCO",
-    "LEON"
-   ]
   }
  ],
- "atualizado": "2027-01-01T21:06:09Z",
+ "atualizado": "2027-01-01T21:09:06Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
@@ -551,8 +553,8 @@
     "base": 307,
     "origem": "meta",
     "posicao_meta": 10,
-    "progresso": 88,
-    "feita": false
+    "progresso": 109,
+    "feita": true
    },
    {
     "id": "variedade",
@@ -570,6 +572,6 @@
     "feita": false
    }
   ],
-  "sequencia": 2
+  "sequencia": 3
  }
 }
