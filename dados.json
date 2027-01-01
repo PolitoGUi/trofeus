@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72215,
- "recorde": 72223,
+ "trofeus": 72217,
+ "recorde": 72225,
  "vitorias": {
-  "3v3": 15540,
+  "3v3": 15541,
   "solo": 864,
   "duo": 1549
  },
@@ -23,10 +23,52 @@
   {
    "dia": "2027-01-01",
    "inicio": 72025,
-   "fim": 72215
+   "fim": 72217
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T213112.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -8,
+   "brawler": "COLT",
+   "mapa": "Bustling Business",
+   "duracao": 91,
+   "craque": false,
+   "aliados": [
+    "MINA",
+    "EDGAR"
+   ],
+   "rivais": [
+    "SURGE",
+    "RICO",
+    "LEON"
+   ]
+  },
+  {
+   "hora": "20270101T212917.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "COLT",
+   "mapa": "Bustling Business",
+   "duracao": 35,
+   "craque": true,
+   "aliados": [
+    "BELLE",
+    "BULL"
+   ],
+   "rivais": [
+    "BROCK",
+    "LILY",
+    "JUJU"
+   ]
+  },
   {
    "hora": "20270101T212324.000Z",
    "modo": "brawlBall",
@@ -503,47 +545,9 @@
     "COLT",
     "8-BIT"
    ]
-  },
-  {
-   "hora": "20270101T133147.000Z",
-   "modo": "lastStand",
-   "tipo": null,
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "RUBY",
-   "mapa": "VOID MASTER FINX",
-   "duracao": null,
-   "craque": false,
-   "aliados": [],
-   "rivais": [
-    "8-BIT",
-    "NANI",
-    "RUBY",
-    "GLOWY"
-   ]
-  },
-  {
-   "hora": "20270101T133004.000Z",
-   "modo": "lastStand",
-   "tipo": null,
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "RUBY",
-   "mapa": "VOID MASTER FINX",
-   "duracao": null,
-   "craque": false,
-   "aliados": [],
-   "rivais": [
-    "SPIKE",
-    "MAX",
-    "KENJI",
-    "STARR NOVA"
-   ]
   }
  ],
- "atualizado": "2027-01-01T21:28:36Z",
+ "atualizado": "2027-01-01T21:31:33Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
