@@ -16,8 +16,8 @@
    "id": "variedade",
    "nome": "Vencer com 3 Brawlers diferentes",
    "alvo": 3,
-   "progresso": 2,
-   "feita": false
+   "progresso": 3,
+   "feita": true
   },
   {
    "id": "desafio",

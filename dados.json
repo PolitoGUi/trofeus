@@ -4,7 +4,7 @@
  "trofeus": 72113,
  "recorde": 72115,
  "vitorias": {
-  "3v3": 15526,
+  "3v3": 15527,
   "solo": 864,
   "duo": 1549
  },
@@ -27,6 +27,44 @@
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T135141.000Z",
+   "modo": "lastStand",
+   "tipo": null,
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "RUBY",
+   "mapa": "VOID MASTER FINX",
+   "duracao": null,
+   "craque": false,
+   "aliados": [],
+   "rivais": [
+    "SIRIUS",
+    "BO",
+    "GLOWY",
+    "SQUEAK"
+   ]
+  },
+  {
+   "hora": "20270101T134902.000Z",
+   "modo": "lastStand",
+   "tipo": null,
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "COLT",
+   "mapa": "VOID MASTER FINX",
+   "duracao": null,
+   "craque": false,
+   "aliados": [],
+   "rivais": [
+    "CROW",
+    "STARR NOVA",
+    "COLT",
+    "8-BIT"
+   ]
+  },
   {
    "hora": "20270101T133147.000Z",
    "modo": "lastStand",
@@ -501,51 +539,9 @@
     "TRUNK",
     "MANDY"
    ]
-  },
-  {
-   "hora": "20270101T005048.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 10,
-   "brawler": "CHESTER",
-   "mapa": "Pinhole Punt",
-   "duracao": 37,
-   "craque": false,
-   "aliados": [
-    "EL PRIMO",
-    "GUS"
-   ],
-   "rivais": [
-    "BIBI",
-    "8-BIT",
-    "EDGAR"
-   ]
-  },
-  {
-   "hora": "20270101T004929.000Z",
-   "modo": "knockout",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "MANDY",
-   "mapa": "Jungle Top",
-   "duracao": 59,
-   "craque": false,
-   "aliados": [
-    "WILLOW",
-    "ANGELO"
-   ],
-   "rivais": [
-    "STU",
-    "SPIKE",
-    "PIPER"
-   ]
   }
  ],
- "atualizado": "2027-01-01T13:32:12Z",
+ "atualizado": "2027-01-01T13:52:51Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
@@ -564,8 +560,8 @@
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 2,
-    "feita": false
+    "progresso": 3,
+    "feita": true
    },
    {
     "id": "desafio",
