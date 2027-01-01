@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72058,
- "recorde": 72058,
+ "trofeus": 72107,
+ "recorde": 72107,
  "vitorias": {
-  "3v3": 15518,
+  "3v3": 15521,
   "solo": 864,
   "duo": 1549
  },
@@ -23,10 +23,73 @@
   {
    "dia": "2027-01-01",
    "inicio": 72025,
-   "fim": 72058
+   "fim": 72107
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T124433.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 19,
+   "brawler": "CHARLIE",
+   "mapa": "Bustling Business",
+   "duracao": 96,
+   "craque": true,
+   "aliados": [
+    "TICK",
+    "LUMI"
+   ],
+   "rivais": [
+    "DRACO",
+    "TRUNK",
+    "PAM"
+   ]
+  },
+  {
+   "hora": "20270101T124214.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 13,
+   "brawler": "CHARLIE",
+   "mapa": "Bustling Business",
+   "duracao": 51,
+   "craque": true,
+   "aliados": [
+    "LOU",
+    "GUS"
+   ],
+   "rivais": [
+    "FRANK",
+    "KENJI",
+    "NITA"
+   ]
+  },
+  {
+   "hora": "20270101T124033.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 17,
+   "brawler": "CHARLIE",
+   "mapa": "Bustling Business",
+   "duracao": 110,
+   "craque": false,
+   "aliados": [
+    "STARR NOVA",
+    "EDGAR"
+   ],
+   "rivais": [
+    "GLOWY",
+    "FRANK",
+    "COLETTE"
+   ]
+  },
   {
    "hora": "20270101T123800.000Z",
    "modo": "brawlBall",
@@ -488,72 +551,9 @@
     "MANDY",
     "GRIFF"
    ]
-  },
-  {
-   "hora": "20261231T232331.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 11,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 150,
-   "craque": false,
-   "aliados": [
-    "SAM",
-    "8-BIT"
-   ],
-   "rivais": [
-    "REY",
-    "EDGAR",
-    "8-BIT"
-   ]
-  },
-  {
-   "hora": "20261231T232011.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 10,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 150,
-   "craque": true,
-   "aliados": [
-    "THUNDER FROGS",
-    "SHADE"
-   ],
-   "rivais": [
-    "GENE",
-    "SHELLY",
-    "CHESTER"
-   ]
-  },
-  {
-   "hora": "20261231T230746.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": -1,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 164,
-   "craque": false,
-   "aliados": [
-    "EL PRIMO",
-    "FANG"
-   ],
-   "rivais": [
-    "LARRY & LAWRIE",
-    "STU",
-    "COLETTE"
-   ]
   }
  ],
- "atualizado": "2027-01-01T12:38:30Z",
+ "atualizado": "2027-01-01T12:45:11Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
@@ -565,7 +565,7 @@
     "base": 307,
     "origem": "meta",
     "posicao_meta": 10,
-    "progresso": 33,
+    "progresso": 82,
     "feita": false
    },
    {
