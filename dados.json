@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72192,
- "recorde": 72196,
+ "trofeus": 72202,
+ "recorde": 72202,
  "vitorias": {
-  "3v3": 15537,
+  "3v3": 15538,
   "solo": 864,
   "duo": 1549
  },
@@ -23,10 +23,31 @@
   {
    "dia": "2027-01-01",
    "inicio": 72025,
-   "fim": 72192
+   "fim": 72202
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270101T183208.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "THUNDER FROGS",
+   "mapa": "Opening Move",
+   "duracao": 51,
+   "craque": true,
+   "aliados": [
+    "CARL",
+    "VINCE"
+   ],
+   "rivais": [
+    "LUMI",
+    "SHELLY",
+    "SPIKE"
+   ]
+  },
   {
    "hora": "20270101T175942.000Z",
    "modo": "knockout",
@@ -516,30 +537,9 @@
     "POCO",
     "LEON"
    ]
-  },
-  {
-   "hora": "20270101T132231.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 10,
-   "brawler": "CHARLIE",
-   "mapa": "Bustling Business",
-   "duracao": 50,
-   "craque": true,
-   "aliados": [
-    "MEEPLE",
-    "LEON"
-   ],
-   "rivais": [
-    "LILY",
-    "POCO",
-    "BONNIE"
-   ]
   }
  ],
- "atualizado": "2027-01-01T18:27:52Z",
+ "atualizado": "2027-01-01T18:32:27Z",
  "missoes": {
   "dia": "2027-01-01",
   "lista": [
