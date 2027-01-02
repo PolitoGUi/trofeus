@@ -24,6 +24,11 @@
    "dia": "2027-01-01",
    "inicio": 72025,
    "fim": 72229
+  },
+  {
+   "dia": "2027-01-02",
+   "inicio": 72229,
+   "fim": 72229
   }
  ],
  "batalhas": [
@@ -549,27 +554,27 @@
    ]
   }
  ],
- "atualizado": "2027-01-01T23:20:47Z",
+ "atualizado": "2027-01-02T05:49:28Z",
  "missoes": {
-  "dia": "2027-01-01",
+  "dia": "2027-01-02",
   "lista": [
    {
     "id": "principal",
-    "brawler": "CHARLIE",
-    "nome": "Charlie",
+    "brawler": "RUBY",
+    "nome": "Ruby",
     "alvo": 100,
-    "base": 307,
+    "base": 257,
     "origem": "meta",
-    "posicao_meta": 10,
-    "progresso": 109,
-    "feita": true
+    "posicao_meta": 1,
+    "progresso": 0,
+    "feita": false
    },
    {
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 7,
-    "feita": true
+    "progresso": 0,
+    "feita": false
    },
    {
     "id": "desafio",

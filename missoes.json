@@ -1,23 +1,23 @@
 {
- "dia": "2027-01-01",
+ "dia": "2027-01-02",
  "lista": [
   {
    "id": "principal",
-   "brawler": "CHARLIE",
-   "nome": "Charlie",
+   "brawler": "RUBY",
+   "nome": "Ruby",
    "alvo": 100,
-   "base": 307,
+   "base": 257,
    "origem": "meta",
-   "posicao_meta": 10,
-   "progresso": 109,
-   "feita": true
+   "posicao_meta": 1,
+   "progresso": 0,
+   "feita": false
   },
   {
    "id": "variedade",
    "nome": "Vencer com 3 Brawlers diferentes",
    "alvo": 3,
-   "progresso": 7,
-   "feita": true
+   "progresso": 0,
+   "feita": false
   },
   {
    "id": "desafio",
@@ -48,6 +48,15 @@
    "brawler": "COLETTE",
    "alvo": 100,
    "ganho": 105
+  },
+  {
+   "dia": "2027-01-01",
+   "jogou": true,
+   "principal": true,
+   "feitas": 2,
+   "brawler": "CHARLIE",
+   "alvo": 100,
+   "ganho": 109
   }
  ],
  "sequencia": 3
