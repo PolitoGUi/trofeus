@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72254,
- "recorde": 72254,
+ "trofeus": 72268,
+ "recorde": 72268,
  "vitorias": {
-  "3v3": 15545,
+  "3v3": 15546,
   "solo": 864,
   "duo": 1549
  },
@@ -28,10 +28,31 @@
   {
    "dia": "2027-01-02",
    "inicio": 72229,
-   "fim": 72254
+   "fim": 72268
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270102T154312.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 14,
+   "brawler": "RUBY",
+   "mapa": "Out in the Open",
+   "duracao": 94,
+   "craque": false,
+   "aliados": [
+    "CHARLIE",
+    "BONNIE"
+   ],
+   "rivais": [
+    "NITA",
+    "WENDY",
+    "THUNDER FROGS"
+   ]
+  },
   {
    "hora": "20270102T130120.000Z",
    "modo": "brawlBall",
@@ -531,30 +552,9 @@
     "BYRON",
     "EL PRIMO"
    ]
-  },
-  {
-   "hora": "20270101T152019.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 60,
-   "craque": false,
-   "aliados": [
-    "BULL",
-    "RICO"
-   ],
-   "rivais": [
-    "GALE",
-    "CROW",
-    "BIBI"
-   ]
   }
  ],
- "atualizado": "2027-01-02T15:23:07Z",
+ "atualizado": "2027-01-02T15:43:35Z",
  "missoes": {
   "dia": "2027-01-02",
   "lista": [
@@ -566,7 +566,7 @@
     "base": 257,
     "origem": "meta",
     "posicao_meta": 1,
-    "progresso": 25,
+    "progresso": 39,
     "feita": false
    },
    {
