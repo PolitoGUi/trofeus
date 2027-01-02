@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72241,
- "recorde": 72241,
+ "trofeus": 72254,
+ "recorde": 72254,
  "vitorias": {
-  "3v3": 15544,
+  "3v3": 15545,
   "solo": 864,
   "duo": 1549
  },
@@ -28,10 +28,31 @@
   {
    "dia": "2027-01-02",
    "inicio": 72229,
-   "fim": 72241
+   "fim": 72254
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270102T130120.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 13,
+   "brawler": "RUBY",
+   "mapa": "In Demand",
+   "duracao": 199,
+   "craque": false,
+   "aliados": [
+    "MANDY",
+    "REY"
+   ],
+   "rivais": [
+    "FINX",
+    "VINCE",
+    "AMBER"
+   ]
+  },
   {
    "hora": "20270102T125651.000Z",
    "modo": "lastStand",
@@ -531,30 +552,9 @@
     "CROW",
     "BIBI"
    ]
-  },
-  {
-   "hora": "20270101T151842.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 10,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 180,
-   "craque": true,
-   "aliados": [
-    "COLT",
-    "BYRON"
-   ],
-   "rivais": [
-    "PENNY",
-    "NANI",
-    "FRANK"
-   ]
   }
  ],
- "atualizado": "2027-01-02T13:00:41Z",
+ "atualizado": "2027-01-02T13:01:44Z",
  "missoes": {
   "dia": "2027-01-02",
   "lista": [
@@ -566,7 +566,7 @@
     "base": 257,
     "origem": "meta",
     "posicao_meta": 1,
-    "progresso": 12,
+    "progresso": 25,
     "feita": false
    },
    {

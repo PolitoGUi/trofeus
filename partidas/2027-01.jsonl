@@ -52,3 +52,4 @@
 {"hora":"20270101T232027.000Z","modo":"knockout","tipo":"ranked","resultado":"victory","posicao":null,"trofeus":12,"brawler":"NORI","mapa":"Opening Move","duracao":105,"craque":true,"aliados":["MANDY","FRANK"],"rivais":["OTIS","BYRON","RICO"]}
 {"hora":"20270102T125350.000Z","modo":"brawlBall","tipo":"ranked","resultado":"victory","posicao":null,"trofeus":12,"brawler":"RUBY","mapa":"Puck City","duracao":153,"craque":false,"aliados":["COLT","GIGI"],"rivais":["RICO","SHELLY","KENJI"]}
 {"hora":"20270102T125651.000Z","modo":"lastStand","tipo":null,"resultado":"victory","posicao":null,"trofeus":null,"brawler":"RUBY","mapa":"BOSS TECH TARA","duracao":null,"craque":false,"aliados":[],"rivais":["MANDY","BOLT"]}
+{"hora":"20270102T130120.000Z","modo":"brawlBall","tipo":"ranked","resultado":"victory","posicao":null,"trofeus":13,"brawler":"RUBY","mapa":"In Demand","duracao":199,"craque":false,"aliados":["MANDY","REY"],"rivais":["FINX","VINCE","AMBER"]}
