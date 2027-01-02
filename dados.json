@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72268,
- "recorde": 72268,
+ "trofeus": 72288,
+ "recorde": 72288,
  "vitorias": {
-  "3v3": 15546,
+  "3v3": 15548,
   "solo": 864,
   "duo": 1549
  },
@@ -28,10 +28,73 @@
   {
    "dia": "2027-01-02",
    "inicio": 72229,
-   "fim": 72268
+   "fim": 72288
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270102T154747.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 11,
+   "brawler": "RUBY",
+   "mapa": "Out in the Open",
+   "duracao": 59,
+   "craque": false,
+   "aliados": [
+    "JANET",
+    "NANI"
+   ],
+   "rivais": [
+    "GUS",
+    "GRIFF",
+    "LUMI"
+   ]
+  },
+  {
+   "hora": "20270102T154620.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 10,
+   "brawler": "RUBY",
+   "mapa": "Out in the Open",
+   "duracao": 36,
+   "craque": false,
+   "aliados": [
+    "NANI",
+    "BUZZ"
+   ],
+   "rivais": [
+    "TICK",
+    "COLT",
+    "CARL"
+   ]
+  },
+  {
+   "hora": "20270102T154456.000Z",
+   "modo": "knockout",
+   "tipo": "ranked",
+   "resultado": "defeat",
+   "posicao": null,
+   "trofeus": -1,
+   "brawler": "RUBY",
+   "mapa": "Out in the Open",
+   "duracao": 68,
+   "craque": false,
+   "aliados": [
+    "BONNIE",
+    "CHARLIE"
+   ],
+   "rivais": [
+    "RUBY",
+    "POCO",
+    "EDGAR"
+   ]
+  },
   {
    "hora": "20270102T154312.000Z",
    "modo": "knockout",
@@ -489,72 +552,9 @@
     "RICO",
     "MANDY"
    ]
-  },
-  {
-   "hora": "20270101T162104.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 13,
-   "brawler": "BIBI",
-   "mapa": "Bustling Business",
-   "duracao": 104,
-   "craque": false,
-   "aliados": [
-    "TICK",
-    "RICO"
-   ],
-   "rivais": [
-    "LUMI",
-    "MELODIE",
-    "BULL"
-   ]
-  },
-  {
-   "hora": "20270101T161847.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 12,
-   "brawler": "BIBI",
-   "mapa": "Bustling Business",
-   "duracao": 70,
-   "craque": false,
-   "aliados": [
-    "COLT",
-    "POCO"
-   ],
-   "rivais": [
-    "MELODIE",
-    "GALE",
-    "WILLOW"
-   ]
-  },
-  {
-   "hora": "20270101T152155.000Z",
-   "modo": "brawlBall",
-   "tipo": "ranked",
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": 11,
-   "brawler": "RUBY",
-   "mapa": "Puck City",
-   "duracao": 67,
-   "craque": true,
-   "aliados": [
-    "ROSA",
-    "8-BIT"
-   ],
-   "rivais": [
-    "BOLT",
-    "BYRON",
-    "EL PRIMO"
-   ]
   }
  ],
- "atualizado": "2027-01-02T15:43:35Z",
+ "atualizado": "2027-01-02T15:50:00Z",
  "missoes": {
   "dia": "2027-01-02",
   "lista": [
@@ -566,7 +566,7 @@
     "base": 257,
     "origem": "meta",
     "posicao_meta": 1,
-    "progresso": 39,
+    "progresso": 59,
     "feita": false
    },
    {
