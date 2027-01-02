@@ -1,10 +1,10 @@
 {
  "tag": "#229J09UU0",
  "nome": "água boricada",
- "trofeus": 72229,
- "recorde": 72229,
+ "trofeus": 72241,
+ "recorde": 72241,
  "vitorias": {
-  "3v3": 15542,
+  "3v3": 15544,
   "solo": 864,
   "duo": 1549
  },
@@ -28,10 +28,48 @@
   {
    "dia": "2027-01-02",
    "inicio": 72229,
-   "fim": 72229
+   "fim": 72241
   }
  ],
  "batalhas": [
+  {
+   "hora": "20270102T125651.000Z",
+   "modo": "lastStand",
+   "tipo": null,
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": null,
+   "brawler": "RUBY",
+   "mapa": "BOSS TECH TARA",
+   "duracao": null,
+   "craque": false,
+   "aliados": [],
+   "rivais": [
+    "MANDY",
+    "BOLT"
+   ]
+  },
+  {
+   "hora": "20270102T125350.000Z",
+   "modo": "brawlBall",
+   "tipo": "ranked",
+   "resultado": "victory",
+   "posicao": null,
+   "trofeus": 12,
+   "brawler": "RUBY",
+   "mapa": "Puck City",
+   "duracao": 153,
+   "craque": false,
+   "aliados": [
+    "COLT",
+    "GIGI"
+   ],
+   "rivais": [
+    "RICO",
+    "SHELLY",
+    "KENJI"
+   ]
+  },
   {
    "hora": "20270101T232027.000Z",
    "modo": "knockout",
@@ -514,47 +552,9 @@
     "NANI",
     "FRANK"
    ]
-  },
-  {
-   "hora": "20270101T145608.000Z",
-   "modo": "lastStand",
-   "tipo": null,
-   "resultado": "victory",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "PIERCE",
-   "mapa": "VOID MASTER FINX",
-   "duracao": null,
-   "craque": false,
-   "aliados": [],
-   "rivais": [
-    "GLOWY",
-    "RUBY",
-    "CROW",
-    "SPIKE"
-   ]
-  },
-  {
-   "hora": "20270101T135141.000Z",
-   "modo": "lastStand",
-   "tipo": null,
-   "resultado": "defeat",
-   "posicao": null,
-   "trofeus": null,
-   "brawler": "RUBY",
-   "mapa": "VOID MASTER FINX",
-   "duracao": null,
-   "craque": false,
-   "aliados": [],
-   "rivais": [
-    "SIRIUS",
-    "BO",
-    "GLOWY",
-    "SQUEAK"
-   ]
   }
  ],
- "atualizado": "2027-01-02T11:15:28Z",
+ "atualizado": "2027-01-02T13:00:41Z",
  "missoes": {
   "dia": "2027-01-02",
   "lista": [
@@ -566,14 +566,14 @@
     "base": 257,
     "origem": "meta",
     "posicao_meta": 1,
-    "progresso": 0,
+    "progresso": 12,
     "feita": false
    },
    {
     "id": "variedade",
     "nome": "Vencer com 3 Brawlers diferentes",
     "alvo": 3,
-    "progresso": 0,
+    "progresso": 1,
     "feita": false
    },
    {

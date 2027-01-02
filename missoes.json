@@ -9,14 +9,14 @@
    "base": 257,
    "origem": "meta",
    "posicao_meta": 1,
-   "progresso": 0,
+   "progresso": 12,
    "feita": false
   },
   {
    "id": "variedade",
    "nome": "Vencer com 3 Brawlers diferentes",
    "alvo": 3,
-   "progresso": 0,
+   "progresso": 1,
    "feita": false
   },
   {
